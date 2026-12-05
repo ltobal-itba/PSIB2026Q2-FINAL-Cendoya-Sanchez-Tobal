@@ -1,1451 +1,1449 @@
-image_id,diagnostico,particion
-ISIC_0007344,Nevus,ajuste
-ISIC_0014623,Queratosis seborreica,ajuste
-ISIC_0013232,Melanoma,ajuste
-ISIC_0013527,Nevus,ajuste
-ISIC_0012159,Nevus,ajuste
-ISIC_0013127,Queratosis seborreica,ajuste
-ISIC_0012965,Nevus,ajuste
-ISIC_0013501,Melanoma,ajuste
-ISIC_0006914,Nevus,ajuste
-ISIC_0013632,Queratosis seborreica,ajuste
-ISIC_0012206,Nevus,ajuste
-ISIC_0015256,Melanoma,ajuste
-ISIC_0014597,Queratosis seborreica,ajuste
-ISIC_0006651,Nevus,ajuste
-ISIC_0007528,Nevus,ajuste
-ISIC_0014310,Queratosis seborreica,ajuste
-ISIC_0012660,Nevus,ajuste
-ISIC_0014979,Melanoma,ajuste
-ISIC_0013128,Nevus,ajuste
-ISIC_0012143,Queratosis seborreica,ajuste
-ISIC_0012547,Nevus,ajuste
-ISIC_0012109,Nevus,ajuste
-ISIC_0014857,Melanoma,ajuste
-ISIC_0014568,Queratosis seborreica,ajuste
-ISIC_0015443,Nevus,ajuste
-ISIC_0015372,Nevus,ajuste
-ISIC_0014572,Queratosis seborreica,ajuste
-ISIC_0014931,Melanoma,ajuste
-ISIC_0012316,Nevus,ajuste
-ISIC_0008524,Nevus,ajuste
-ISIC_0014055,Queratosis seborreica,ajuste
-ISIC_0007235,Nevus,ajuste
-ISIC_0014946,Melanoma,ajuste
-ISIC_0013010,Nevus,ajuste
-ISIC_0014382,Queratosis seborreica,ajuste
-ISIC_0006815,Nevus,ajuste
-ISIC_0012151,Melanoma,ajuste
-ISIC_0015445,Nevus,ajuste
-ISIC_0014637,Queratosis seborreica,ajuste
-ISIC_0012126,Nevus,ajuste
-ISIC_0012254,Queratosis seborreica,ajuste
-ISIC_0003539,Nevus,ajuste
-ISIC_0012288,Melanoma,ajuste
-ISIC_0012160,Nevus,ajuste
-ISIC_0014038,Queratosis seborreica,ajuste
-ISIC_0015313,Nevus,ajuste
-ISIC_0007241,Nevus,ajuste
-ISIC_0012434,Melanoma,ajuste
-ISIC_0014620,Queratosis seborreica,ajuste
-ISIC_0006671,Nevus,ajuste
-ISIC_0013562,Nevus,ajuste
-ISIC_0012380,Queratosis seborreica,ajuste
-ISIC_0013651,Melanoma,ajuste
-ISIC_0013082,Nevus,ajuste
-ISIC_0001769,Nevus,ajuste
-ISIC_0014139,Queratosis seborreica,ajuste
-ISIC_0013104,Nevus,ajuste
-ISIC_0013663,Melanoma,ajuste
-ISIC_0012127,Nevus,ajuste
-ISIC_0014610,Queratosis seborreica,ajuste
-ISIC_0012313,Nevus,ajuste
-ISIC_0014985,Melanoma,ajuste
-ISIC_0012876,Nevus,ajuste
-ISIC_0014212,Queratosis seborreica,ajuste
-ISIC_0010459,Nevus,ajuste
-ISIC_0012513,Queratosis seborreica,ajuste
-ISIC_0009995,Nevus,ajuste
-ISIC_0015124,Melanoma,ajuste
-ISIC_0012222,Nevus,ajuste
-ISIC_0013945,Queratosis seborreica,ajuste
-ISIC_0012191,Nevus,ajuste
-ISIC_0015144,Nevus,ajuste
-ISIC_0013491,Melanoma,ajuste
-ISIC_0014601,Queratosis seborreica,ajuste
-ISIC_0012956,Nevus,ajuste
-ISIC_0015496,Nevus,ajuste
-ISIC_0012204,Queratosis seborreica,ajuste
-ISIC_0014688,Melanoma,ajuste
-ISIC_0003582,Nevus,ajuste
-ISIC_0012400,Nevus,ajuste
-ISIC_0014611,Queratosis seborreica,ajuste
-ISIC_0013561,Nevus,ajuste
-ISIC_0012099,Melanoma,ajuste
-ISIC_0012201,Nevus,ajuste
-ISIC_0014633,Queratosis seborreica,ajuste
-ISIC_0003805,Nevus,ajuste
-ISIC_0014037,Melanoma,ajuste
-ISIC_0012306,Nevus,ajuste
-ISIC_0013637,Queratosis seborreica,ajuste
-ISIC_0013132,Nevus,ajuste
-ISIC_0014624,Queratosis seborreica,ajuste
-ISIC_0014162,Nevus,ajuste
-ISIC_0013644,Melanoma,ajuste
-ISIC_0014989,Nevus,ajuste
-ISIC_0013215,Queratosis seborreica,ajuste
-ISIC_0015043,Nevus,ajuste
-ISIC_0013793,Nevus,ajuste
-ISIC_0013518,Melanoma,ajuste
-ISIC_0015062,Queratosis seborreica,ajuste
-ISIC_0004337,Nevus,ajuste
-ISIC_0007141,Nevus,ajuste
-ISIC_0014608,Queratosis seborreica,ajuste
-ISIC_0014809,Melanoma,ajuste
-ISIC_0003462,Nevus,ajuste
-ISIC_0007332,Nevus,ajuste
-ISIC_0012959,Queratosis seborreica,ajuste
-ISIC_0012221,Nevus,ajuste
-ISIC_0013549,Melanoma,ajuste
-ISIC_0003657,Nevus,ajuste
-ISIC_0012417,Queratosis seborreica,ajuste
-ISIC_0014211,Nevus,ajuste
-ISIC_0001871,Nevus,ajuste
-ISIC_0014616,Queratosis seborreica,ajuste
-ISIC_0013828,Melanoma,ajuste
-ISIC_0012538,Nevus,ajuste
-ISIC_0012927,Queratosis seborreica,ajuste
-ISIC_0014829,Nevus,ajuste
-ISIC_0013736,Melanoma,ajuste
-ISIC_0012335,Nevus,ajuste
-ISIC_0013863,Queratosis seborreica,ajuste
-ISIC_0015211,Nevus,ajuste
-ISIC_0015483,Nevus,ajuste
-ISIC_0014558,Melanoma,ajuste
-ISIC_0012720,Queratosis seborreica,ajuste
-ISIC_0012746,Nevus,ajuste
-ISIC_0012256,Nevus,ajuste
-ISIC_0012383,Queratosis seborreica,ajuste
-ISIC_0015243,Melanoma,ajuste
-ISIC_0008025,Nevus,ajuste
-ISIC_0012684,Nevus,ajuste
-ISIC_0014712,Queratosis seborreica,ajuste
-ISIC_0015401,Nevus,ajuste
-ISIC_0014302,Melanoma,ajuste
-ISIC_0014937,Nevus,ajuste
-ISIC_0012210,Queratosis seborreica,ajuste
-ISIC_0001852,Nevus,ajuste
-ISIC_0012492,Queratosis seborreica,ajuste
-ISIC_0014945,Nevus,ajuste
-ISIC_0013702,Melanoma,ajuste
-ISIC_0014178,Nevus,ajuste
-ISIC_0014618,Queratosis seborreica,ajuste
-ISIC_0015627,Nevus,ajuste
-ISIC_0014428,Melanoma,ajuste
-ISIC_0007796,Nevus,ajuste
-ISIC_0013421,Queratosis seborreica,ajuste
-ISIC_0013188,Nevus,ajuste
-ISIC_0007156,Nevus,ajuste
-ISIC_0014217,Melanoma,ajuste
-ISIC_0014635,Queratosis seborreica,ajuste
-ISIC_0013898,Nevus,ajuste
-ISIC_0002469,Nevus,entrenamiento
-ISIC_0013844,Melanoma,entrenamiento
-ISIC_0014665,Nevus,entrenamiento
-ISIC_0012097,Nevus,entrenamiento
-ISIC_0000311,Melanoma,entrenamiento
-ISIC_0015108,Queratosis seborreica,entrenamiento
-ISIC_0012135,Nevus,entrenamiento
-ISIC_0014249,Melanoma,entrenamiento
-ISIC_0012711,Nevus,entrenamiento
-ISIC_0012311,Nevus,entrenamiento
-ISIC_0013762,Melanoma,entrenamiento
-ISIC_0000471,Nevus,entrenamiento
-ISIC_0010227,Nevus,entrenamiento
-ISIC_0014229,Melanoma,entrenamiento
-ISIC_0015006,Queratosis seborreica,entrenamiento
-ISIC_0012789,Nevus,entrenamiento
-ISIC_0013997,Melanoma,entrenamiento
-ISIC_0014069,Nevus,entrenamiento
-ISIC_0010494,Nevus,entrenamiento
-ISIC_0000149,Melanoma,entrenamiento
-ISIC_0012187,Nevus,entrenamiento
-ISIC_0000206,Nevus,entrenamiento
-ISIC_0014337,Melanoma,entrenamiento
-ISIC_0010586,Nevus,entrenamiento
-ISIC_0014607,Queratosis seborreica,entrenamiento
-ISIC_0013429,Melanoma,entrenamiento
-ISIC_0011321,Nevus,entrenamiento
-ISIC_0014158,Nevus,entrenamiento
-ISIC_0009950,Melanoma,entrenamiento
-ISIC_0012322,Nevus,entrenamiento
-ISIC_0010220,Nevus,entrenamiento
-ISIC_0000314,Melanoma,entrenamiento
-ISIC_0014855,Nevus,entrenamiento
-ISIC_0013088,Queratosis seborreica,entrenamiento
-ISIC_0010350,Melanoma,entrenamiento
-ISIC_0012506,Nevus,entrenamiento
-ISIC_0013806,Nevus,entrenamiento
-ISIC_0010000,Melanoma,entrenamiento
-ISIC_0000423,Nevus,entrenamiento
-ISIC_0014866,Nevus,entrenamiento
-ISIC_0000533,Melanoma,entrenamiento
-ISIC_0010020,Nevus,entrenamiento
-ISIC_0014602,Queratosis seborreica,entrenamiento
-ISIC_0000184,Nevus,entrenamiento
-ISIC_0014501,Melanoma,entrenamiento
-ISIC_0011322,Nevus,entrenamiento
-ISIC_0013141,Melanoma,entrenamiento
-ISIC_0002616,Nevus,entrenamiento
-ISIC_0012806,Nevus,entrenamiento
-ISIC_0014385,Melanoma,entrenamiento
-ISIC_0006776,Nevus,entrenamiento
-ISIC_0013181,Nevus,entrenamiento
-ISIC_0013427,Melanoma,entrenamiento
-ISIC_0012516,Queratosis seborreica,entrenamiento
-ISIC_0000205,Nevus,entrenamiento
-ISIC_0000146,Melanoma,entrenamiento
-ISIC_0013275,Nevus,entrenamiento
-ISIC_0009895,Nevus,entrenamiento
-ISIC_0013258,Melanoma,entrenamiento
-ISIC_0000213,Nevus,entrenamiento
-ISIC_0012844,Nevus,entrenamiento
-ISIC_0014325,Melanoma,entrenamiento
-ISIC_0014578,Queratosis seborreica,entrenamiento
-ISIC_0010449,Nevus,entrenamiento
-ISIC_0011349,Melanoma,entrenamiento
-ISIC_0011306,Nevus,entrenamiento
-ISIC_0000235,Nevus,entrenamiento
-ISIC_0013581,Melanoma,entrenamiento
-ISIC_0009929,Nevus,entrenamiento
-ISIC_0000478,Nevus,entrenamiento
-ISIC_0001126,Melanoma,entrenamiento
-ISIC_0000068,Nevus,entrenamiento
-ISIC_0013146,Queratosis seborreica,entrenamiento
-ISIC_0000487,Melanoma,entrenamiento
-ISIC_0014926,Nevus,entrenamiento
-ISIC_0009504,Nevus,entrenamiento
-ISIC_0015190,Melanoma,entrenamiento
-ISIC_0011336,Nevus,entrenamiento
-ISIC_0006021,Nevus,entrenamiento
-ISIC_0012391,Melanoma,entrenamiento
-ISIC_0012175,Nevus,entrenamiento
-ISIC_0012224,Queratosis seborreica,entrenamiento
-ISIC_0000162,Melanoma,entrenamiento
-ISIC_0013487,Nevus,entrenamiento
-ISIC_0000081,Nevus,entrenamiento
-ISIC_0010587,Melanoma,entrenamiento
-ISIC_0013243,Nevus,entrenamiento
-ISIC_0007475,Nevus,entrenamiento
-ISIC_0000165,Melanoma,entrenamiento
-ISIC_0010025,Nevus,entrenamiento
-ISIC_0014504,Queratosis seborreica,entrenamiento
-ISIC_0012777,Nevus,entrenamiento
-ISIC_0013079,Melanoma,entrenamiento
-ISIC_0000120,Nevus,entrenamiento
-ISIC_0000148,Melanoma,entrenamiento
-ISIC_0012285,Nevus,entrenamiento
-ISIC_0000345,Nevus,entrenamiento
-ISIC_0014347,Melanoma,entrenamiento
-ISIC_0013136,Nevus,entrenamiento
-ISIC_0013208,Nevus,entrenamiento
-ISIC_0000155,Melanoma,entrenamiento
-ISIC_0014593,Queratosis seborreica,entrenamiento
-ISIC_0012706,Nevus,entrenamiento
-ISIC_0013845,Melanoma,entrenamiento
-ISIC_0000044,Nevus,entrenamiento
-ISIC_0000523,Nevus,entrenamiento
-ISIC_0014171,Melanoma,entrenamiento
-ISIC_0000189,Nevus,entrenamiento
-ISIC_0014438,Nevus,entrenamiento
-ISIC_0010265,Melanoma,entrenamiento
-ISIC_0013680,Queratosis seborreica,entrenamiento
-ISIC_0014779,Nevus,entrenamiento
-ISIC_0000169,Melanoma,entrenamiento
-ISIC_0011162,Nevus,entrenamiento
-ISIC_0013053,Nevus,entrenamiento
-ISIC_0011348,Melanoma,entrenamiento
-ISIC_0000357,Nevus,entrenamiento
-ISIC_0009953,Nevus,entrenamiento
-ISIC_0001140,Melanoma,entrenamiento
-ISIC_0009942,Nevus,entrenamiento
-ISIC_0012329,Queratosis seborreica,entrenamiento
-ISIC_0014327,Melanoma,entrenamiento
-ISIC_0013942,Nevus,entrenamiento
-ISIC_0014433,Nevus,entrenamiento
-ISIC_0013567,Melanoma,entrenamiento
-ISIC_0012529,Nevus,entrenamiento
-ISIC_0010465,Nevus,entrenamiento
-ISIC_0014316,Melanoma,entrenamiento
-ISIC_0013886,Nevus,entrenamiento
-ISIC_0014579,Queratosis seborreica,entrenamiento
-ISIC_0011214,Nevus,entrenamiento
-ISIC_0013634,Melanoma,entrenamiento
-ISIC_0011338,Nevus,entrenamiento
-ISIC_0010011,Melanoma,entrenamiento
-ISIC_0011083,Nevus,entrenamiento
-ISIC_0000057,Nevus,entrenamiento
-ISIC_0012298,Melanoma,entrenamiento
-ISIC_0013163,Nevus,entrenamiento
-ISIC_0013371,Queratosis seborreica,entrenamiento
-ISIC_0013326,Nevus,entrenamiento
-ISIC_0014545,Melanoma,entrenamiento
-ISIC_0013192,Nevus,entrenamiento
-ISIC_0014013,Melanoma,entrenamiento
-ISIC_0000499,Nevus,entrenamiento
-ISIC_0011211,Nevus,entrenamiento
-ISIC_0014132,Melanoma,entrenamiento
-ISIC_0008992,Nevus,entrenamiento
-ISIC_0014225,Nevus,entrenamiento
-ISIC_0009955,Melanoma,entrenamiento
-ISIC_0012377,Queratosis seborreica,entrenamiento
-ISIC_0000465,Nevus,entrenamiento
-ISIC_0014190,Melanoma,entrenamiento
-ISIC_0000488,Nevus,entrenamiento
-ISIC_0010847,Nevus,entrenamiento
-ISIC_0000550,Melanoma,entrenamiento
-ISIC_0014692,Nevus,entrenamiento
-ISIC_0013027,Nevus,entrenamiento
-ISIC_0013936,Melanoma,entrenamiento
-ISIC_0013174,Queratosis seborreica,entrenamiento
-ISIC_0010184,Nevus,entrenamiento
-ISIC_0009960,Melanoma,entrenamiento
-ISIC_0012445,Nevus,entrenamiento
-ISIC_0008256,Nevus,entrenamiento
-ISIC_0013578,Melanoma,entrenamiento
-ISIC_0013438,Nevus,entrenamiento
-ISIC_0009896,Nevus,entrenamiento
-ISIC_0000277,Melanoma,entrenamiento
-ISIC_0009987,Nevus,entrenamiento
-ISIC_0013059,Queratosis seborreica,entrenamiento
-ISIC_0013656,Nevus,entrenamiento
-ISIC_0000300,Melanoma,entrenamiento
-ISIC_0013748,Nevus,entrenamiento
-ISIC_0011130,Melanoma,entrenamiento
-ISIC_0014869,Nevus,entrenamiento
-ISIC_0014317,Nevus,entrenamiento
-ISIC_0009898,Melanoma,entrenamiento
-ISIC_0003051,Nevus,entrenamiento
-ISIC_0012884,Queratosis seborreica,entrenamiento
-ISIC_0013213,Nevus,entrenamiento
-ISIC_0014092,Melanoma,entrenamiento
-ISIC_0000323,Nevus,entrenamiento
-ISIC_0000004,Melanoma,entrenamiento
-ISIC_0009932,Nevus,entrenamiento
-ISIC_0013480,Nevus,entrenamiento
-ISIC_0014183,Melanoma,entrenamiento
-ISIC_0008406,Nevus,entrenamiento
-ISIC_0002287,Nevus,entrenamiento
-ISIC_0012455,Queratosis seborreica,entrenamiento
-ISIC_0013840,Melanoma,entrenamiento
-ISIC_0014694,Nevus,entrenamiento
-ISIC_0000463,Melanoma,entrenamiento
-ISIC_0000882,Nevus,entrenamiento
-ISIC_0002647,Nevus,entrenamiento
-ISIC_0000026,Melanoma,entrenamiento
-ISIC_0011347,Nevus,entrenamiento
-ISIC_0000006,Nevus,entrenamiento
-ISIC_0013610,Melanoma,entrenamiento
-ISIC_0012291,Queratosis seborreica,entrenamiento
-ISIC_0011330,Nevus,entrenamiento
-ISIC_0010171,Melanoma,entrenamiento
-ISIC_0011310,Nevus,entrenamiento
-ISIC_0000382,Nevus,entrenamiento
-ISIC_0001148,Melanoma,entrenamiento
-ISIC_0000214,Nevus,entrenamiento
-ISIC_0012460,Nevus,entrenamiento
-ISIC_0014163,Melanoma,entrenamiento
-ISIC_0013876,Queratosis seborreica,entrenamiento
-ISIC_0009954,Nevus,entrenamiento
-ISIC_0014762,Nevus,entrenamiento
-ISIC_0000147,Melanoma,entrenamiento
-ISIC_0013486,Nevus,entrenamiento
-ISIC_0015045,Melanoma,entrenamiento
-ISIC_0009925,Nevus,entrenamiento
-ISIC_0013229,Nevus,entrenamiento
-ISIC_0015200,Melanoma,entrenamiento
-ISIC_0000369,Nevus,entrenamiento
-ISIC_0013584,Queratosis seborreica,entrenamiento
-ISIC_0013688,Nevus,entrenamiento
-ISIC_0014187,Melanoma,entrenamiento
-ISIC_0013835,Nevus,entrenamiento
-ISIC_0000307,Melanoma,entrenamiento
-ISIC_0000098,Nevus,entrenamiento
-ISIC_0008528,Nevus,entrenamiento
-ISIC_0000410,Melanoma,entrenamiento
-ISIC_0003056,Nevus,entrenamiento
-ISIC_0014264,Queratosis seborreica,entrenamiento
-ISIC_0012673,Nevus,entrenamiento
-ISIC_0009910,Melanoma,entrenamiento
-ISIC_0000496,Nevus,entrenamiento
-ISIC_0013986,Melanoma,entrenamiento
-ISIC_0012658,Nevus,entrenamiento
-ISIC_0013843,Nevus,entrenamiento
-ISIC_0011176,Melanoma,entrenamiento
-ISIC_0010856,Nevus,entrenamiento
-ISIC_0014783,Nevus,entrenamiento
-ISIC_0014640,Queratosis seborreica,entrenamiento
-ISIC_0000167,Melanoma,entrenamiento
-ISIC_0000433,Nevus,entrenamiento
-ISIC_0000056,Melanoma,entrenamiento
-ISIC_0000354,Nevus,entrenamiento
-ISIC_0012823,Nevus,entrenamiento
-ISIC_0015005,Melanoma,entrenamiento
-ISIC_0012740,Nevus,entrenamiento
-ISIC_0009982,Nevus,entrenamiento
-ISIC_0000549,Melanoma,entrenamiento
-ISIC_0012433,Queratosis seborreica,entrenamiento
-ISIC_0000260,Nevus,entrenamiento
-ISIC_0000302,Melanoma,entrenamiento
-ISIC_0009871,Nevus,entrenamiento
-ISIC_0010092,Nevus,entrenamiento
-ISIC_0014919,Melanoma,entrenamiento
-ISIC_0010348,Nevus,entrenamiento
-ISIC_0014923,Nevus,entrenamiento
-ISIC_0014331,Melanoma,entrenamiento
-ISIC_0014583,Queratosis seborreica,entrenamiento
-ISIC_0014825,Nevus,entrenamiento
-ISIC_0010362,Nevus,entrenamiento
-ISIC_0014076,Melanoma,entrenamiento
-ISIC_0012489,Nevus,entrenamiento
-ISIC_0010241,Melanoma,entrenamiento
-ISIC_0010858,Nevus,entrenamiento
-ISIC_0011173,Nevus,entrenamiento
-ISIC_0014422,Melanoma,entrenamiento
-ISIC_0000475,Nevus,entrenamiento
-ISIC_0012217,Queratosis seborreica,entrenamiento
-ISIC_0010248,Nevus,entrenamiento
-ISIC_0000415,Melanoma,entrenamiento
-ISIC_0000489,Nevus,entrenamiento
-ISIC_0001103,Melanoma,entrenamiento
-ISIC_0000327,Nevus,entrenamiento
-ISIC_0010460,Nevus,entrenamiento
-ISIC_0000295,Melanoma,entrenamiento
-ISIC_0008552,Nevus,entrenamiento
-ISIC_0013397,Queratosis seborreica,entrenamiento
-ISIC_0000085,Nevus,entrenamiento
-ISIC_0000031,Melanoma,entrenamiento
-ISIC_0013713,Nevus,entrenamiento
-ISIC_0013499,Melanoma,entrenamiento
-ISIC_0010051,Nevus,entrenamiento
-ISIC_0013224,Nevus,entrenamiento
-ISIC_0013490,Melanoma,entrenamiento
-ISIC_0009870,Nevus,entrenamiento
-ISIC_0010444,Nevus,entrenamiento
-ISIC_0014554,Queratosis seborreica,entrenamiento
-ISIC_0000077,Melanoma,entrenamiento
-ISIC_0000479,Nevus,entrenamiento
-ISIC_0010379,Melanoma,entrenamiento
-ISIC_0010105,Nevus,entrenamiento
-ISIC_0013837,Nevus,entrenamiento
-ISIC_0011163,Melanoma,entrenamiento
-ISIC_0012662,Nevus,entrenamiento
-ISIC_0010467,Nevus,entrenamiento
-ISIC_0010596,Melanoma,entrenamiento
-ISIC_0012475,Queratosis seborreica,entrenamiento
-ISIC_0000118,Nevus,entrenamiento
-ISIC_0000999,Nevus,entrenamiento
-ISIC_0001142,Melanoma,entrenamiento
-ISIC_0000473,Nevus,entrenamiento
-ISIC_0010267,Melanoma,entrenamiento
-ISIC_0014073,Nevus,entrenamiento
-ISIC_0014913,Nevus,entrenamiento
-ISIC_0013995,Melanoma,entrenamiento
-ISIC_0012653,Nevus,entrenamiento
-ISIC_0014811,Queratosis seborreica,entrenamiento
-ISIC_0014685,Nevus,entrenamiento
-ISIC_0013573,Melanoma,entrenamiento
-ISIC_0010222,Nevus,entrenamiento
-ISIC_0014518,Melanoma,entrenamiento
-ISIC_0003728,Nevus,entrenamiento
-ISIC_0013304,Nevus,entrenamiento
-ISIC_0013831,Melanoma,entrenamiento
-ISIC_0000063,Nevus,entrenamiento
-ISIC_0015233,Queratosis seborreica,entrenamiento
-ISIC_0011203,Nevus,entrenamiento
-ISIC_0000297,Melanoma,entrenamiento
-ISIC_0013114,Nevus,entrenamiento
-ISIC_0001119,Melanoma,entrenamiento
-ISIC_0012213,Nevus,entrenamiento
-ISIC_0010100,Nevus,entrenamiento
-ISIC_0013984,Melanoma,entrenamiento
-ISIC_0012905,Nevus,entrenamiento
-ISIC_0013474,Queratosis seborreica,entrenamiento
-ISIC_0000263,Nevus,entrenamiento
-ISIC_0013865,Melanoma,entrenamiento
-ISIC_0000186,Nevus,entrenamiento
-ISIC_0014308,Melanoma,entrenamiento
-ISIC_0014046,Nevus,entrenamiento
-ISIC_0014696,Nevus,entrenamiento
-ISIC_0000074,Melanoma,entrenamiento
-ISIC_0012209,Nevus,entrenamiento
-ISIC_0000245,Nevus,entrenamiento
-ISIC_0012810,Queratosis seborreica,entrenamiento
-ISIC_0010036,Melanoma,entrenamiento
-ISIC_0000093,Nevus,entrenamiento
-ISIC_0011359,Nevus,entrenamiento
-ISIC_0014507,Melanoma,entrenamiento
-ISIC_0012284,Nevus,entrenamiento
-ISIC_0000552,Melanoma,entrenamiento
-ISIC_0000409,Nevus,entrenamiento
-ISIC_0000419,Nevus,entrenamiento
-ISIC_0013671,Melanoma,entrenamiento
-ISIC_0014537,Queratosis seborreica,entrenamiento
-ISIC_0010585,Nevus,entrenamiento
-ISIC_0009902,Nevus,entrenamiento
-ISIC_0014360,Melanoma,entrenamiento
-ISIC_0013922,Nevus,entrenamiento
-ISIC_0000395,Melanoma,entrenamiento
-ISIC_0010589,Nevus,entrenamiento
-ISIC_0012539,Nevus,entrenamiento
-ISIC_0014788,Melanoma,entrenamiento
-ISIC_0010346,Nevus,entrenamiento
-ISIC_0013742,Queratosis seborreica,entrenamiento
-ISIC_0000201,Nevus,entrenamiento
-ISIC_0010225,Melanoma,entrenamiento
-ISIC_0012261,Nevus,entrenamiento
-ISIC_0014832,Melanoma,entrenamiento
-ISIC_0013287,Nevus,entrenamiento
-ISIC_0010257,Nevus,entrenamiento
-ISIC_0009868,Melanoma,entrenamiento
-ISIC_0013257,Nevus,entrenamiento
-ISIC_0013065,Queratosis seborreica,entrenamiento
-ISIC_0010019,Nevus,entrenamiento
-ISIC_0014366,Melanoma,entrenamiento
-ISIC_0000538,Nevus,entrenamiento
-ISIC_0000412,Melanoma,entrenamiento
-ISIC_0010088,Nevus,entrenamiento
-ISIC_0000329,Nevus,entrenamiento
-ISIC_0014133,Melanoma,entrenamiento
-ISIC_0014782,Nevus,entrenamiento
-ISIC_0013014,Queratosis seborreica,entrenamiento
-ISIC_0013369,Nevus,entrenamiento
-ISIC_0010476,Melanoma,entrenamiento
-ISIC_0000132,Nevus,entrenamiento
-ISIC_0013594,Melanoma,entrenamiento
-ISIC_0000443,Nevus,entrenamiento
-ISIC_0013962,Nevus,entrenamiento
-ISIC_0000445,Melanoma,entrenamiento
-ISIC_0000199,Nevus,entrenamiento
-ISIC_0011165,Nevus,entrenamiento
-ISIC_0014311,Queratosis seborreica,entrenamiento
-ISIC_0012749,Melanoma,entrenamiento
-ISIC_0009998,Nevus,entrenamiento
-ISIC_0010170,Nevus,entrenamiento
-ISIC_0000030,Melanoma,entrenamiento
-ISIC_0010078,Nevus,entrenamiento
-ISIC_0010329,Melanoma,entrenamiento
-ISIC_0000486,Nevus,entrenamiento
-ISIC_0000219,Nevus,entrenamiento
-ISIC_0011136,Melanoma,entrenamiento
-ISIC_0014571,Queratosis seborreica,entrenamiento
-ISIC_0000008,Nevus,entrenamiento
-ISIC_0000481,Nevus,entrenamiento
-ISIC_0014987,Melanoma,entrenamiento
-ISIC_0014431,Nevus,entrenamiento
-ISIC_0010034,Melanoma,entrenamiento
-ISIC_0013836,Nevus,entrenamiento
-ISIC_0010330,Nevus,entrenamiento
-ISIC_0000522,Melanoma,entrenamiento
-ISIC_0012481,Nevus,entrenamiento
-ISIC_0013731,Queratosis seborreica,entrenamiento
-ISIC_0013039,Nevus,entrenamiento
-ISIC_0010860,Melanoma,entrenamiento
-ISIC_0013080,Nevus,entrenamiento
-ISIC_0000313,Melanoma,entrenamiento
-ISIC_0014166,Nevus,entrenamiento
-ISIC_0012271,Nevus,entrenamiento
-ISIC_0014079,Melanoma,entrenamiento
-ISIC_0014093,Nevus,entrenamiento
-ISIC_0015112,Queratosis seborreica,entrenamiento
-ISIC_0012700,Nevus,entrenamiento
-ISIC_0014127,Melanoma,entrenamiento
-ISIC_0011164,Nevus,entrenamiento
-ISIC_0014099,Melanoma,entrenamiento
-ISIC_0000536,Nevus,entrenamiento
-ISIC_0010059,Nevus,entrenamiento
-ISIC_0000156,Melanoma,entrenamiento
-ISIC_0000104,Nevus,entrenamiento
-ISIC_0012237,Queratosis seborreica,entrenamiento
-ISIC_0000009,Nevus,entrenamiento
-ISIC_0013500,Melanoma,entrenamiento
-ISIC_0012246,Nevus,entrenamiento
-ISIC_0007693,Nevus,entrenamiento
-ISIC_0000289,Melanoma,entrenamiento
-ISIC_0014197,Nevus,entrenamiento
-ISIC_0011099,Melanoma,entrenamiento
-ISIC_0004110,Nevus,entrenamiento
-ISIC_0010326,Nevus,entrenamiento
-ISIC_0013165,Queratosis seborreica,entrenamiento
-ISIC_0014108,Melanoma,entrenamiento
-ISIC_0000493,Nevus,entrenamiento
-ISIC_0010458,Nevus,entrenamiento
-ISIC_0014136,Melanoma,entrenamiento
-ISIC_0013772,Nevus,entrenamiento
-ISIC_0000484,Melanoma,entrenamiento
-ISIC_0013935,Nevus,entrenamiento
-ISIC_0014001,Nevus,entrenamiento
-ISIC_0013626,Melanoma,entrenamiento
-ISIC_0014577,Queratosis seborreica,entrenamiento
-ISIC_0014274,Nevus,entrenamiento
-ISIC_0002438,Nevus,entrenamiento
-ISIC_0010029,Melanoma,entrenamiento
-ISIC_0014851,Nevus,entrenamiento
-ISIC_0014290,Melanoma,entrenamiento
-ISIC_0000239,Nevus,entrenamiento
-ISIC_0012544,Nevus,entrenamiento
-ISIC_0014476,Melanoma,entrenamiento
-ISIC_0011333,Nevus,entrenamiento
-ISIC_0012469,Queratosis seborreica,entrenamiento
-ISIC_0000453,Nevus,entrenamiento
-ISIC_0000555,Melanoma,entrenamiento
-ISIC_0000047,Nevus,entrenamiento
-ISIC_0014189,Melanoma,entrenamiento
-ISIC_0010064,Nevus,entrenamiento
-ISIC_0010168,Nevus,entrenamiento
-ISIC_0013815,Melanoma,entrenamiento
-ISIC_0014839,Nevus,entrenamiento
-ISIC_0013443,Queratosis seborreica,entrenamiento
-ISIC_0010374,Nevus,entrenamiento
-ISIC_0000035,Melanoma,entrenamiento
-ISIC_0000275,Nevus,entrenamiento
-ISIC_0010237,Nevus,entrenamiento
-ISIC_0013672,Melanoma,entrenamiento
-ISIC_0000456,Nevus,entrenamiento
-ISIC_0010094,Melanoma,entrenamiento
-ISIC_0010443,Nevus,entrenamiento
-ISIC_0002829,Nevus,entrenamiento
-ISIC_0013890,Queratosis seborreica,entrenamiento
-ISIC_0000160,Melanoma,entrenamiento
-ISIC_0013423,Nevus,entrenamiento
-ISIC_0013559,Nevus,entrenamiento
-ISIC_0011095,Melanoma,entrenamiento
-ISIC_0013789,Nevus,entrenamiento
-ISIC_0013975,Melanoma,entrenamiento
-ISIC_0012670,Nevus,entrenamiento
-ISIC_0000532,Nevus,entrenamiento
-ISIC_0014641,Queratosis seborreica,entrenamiento
-ISIC_0000299,Melanoma,entrenamiento
-ISIC_0013971,Nevus,entrenamiento
-ISIC_0013075,Nevus,entrenamiento
-ISIC_0000511,Melanoma,entrenamiento
-ISIC_0009972,Nevus,entrenamiento
-ISIC_0015219,Melanoma,entrenamiento
-ISIC_0014834,Nevus,entrenamiento
-ISIC_0000503,Nevus,entrenamiento
-ISIC_0000139,Melanoma,entrenamiento
-ISIC_0014823,Queratosis seborreica,entrenamiento
-ISIC_0002885,Nevus,entrenamiento
-ISIC_0013047,Nevus,entrenamiento
-ISIC_0009993,Melanoma,entrenamiento
-ISIC_0006982,Nevus,entrenamiento
-ISIC_0014951,Melanoma,entrenamiento
-ISIC_0009991,Nevus,entrenamiento
-ISIC_0010186,Nevus,entrenamiento
-ISIC_0010207,Melanoma,entrenamiento
-ISIC_0010244,Nevus,entrenamiento
-ISIC_0013635,Queratosis seborreica,entrenamiento
-ISIC_0013456,Nevus,entrenamiento
-ISIC_0000551,Melanoma,entrenamiento
-ISIC_0000485,Nevus,entrenamiento
-ISIC_0012715,Melanoma,entrenamiento
-ISIC_0000510,Nevus,entrenamiento
-ISIC_0010022,Nevus,entrenamiento
-ISIC_0000161,Melanoma,entrenamiento
-ISIC_0010028,Nevus,entrenamiento
-ISIC_0012299,Queratosis seborreica,entrenamiento
-ISIC_0013424,Nevus,entrenamiento
-ISIC_0012512,Melanoma,entrenamiento
-ISIC_0010571,Nevus,entrenamiento
-ISIC_0000379,Nevus,entrenamiento
-ISIC_0000151,Melanoma,entrenamiento
-ISIC_0014860,Nevus,entrenamiento
-ISIC_0014357,Melanoma,entrenamiento
-ISIC_0013675,Nevus,entrenamiento
-ISIC_0012303,Nevus,entrenamiento
-ISIC_0012898,Queratosis seborreica,entrenamiento
-ISIC_0010466,Melanoma,entrenamiento
-ISIC_0000042,Nevus,entrenamiento
-ISIC_0008207,Nevus,entrenamiento
-ISIC_0011210,Melanoma,entrenamiento
-ISIC_0012710,Nevus,entrenamiento
-ISIC_0013740,Melanoma,entrenamiento
-ISIC_0000133,Nevus,entrenamiento
-ISIC_0011114,Nevus,entrenamiento
-ISIC_0015189,Melanoma,entrenamiento
-ISIC_0014646,Queratosis seborreica,entrenamiento
-ISIC_0012496,Nevus,entrenamiento
-ISIC_0013523,Nevus,entrenamiento
-ISIC_0013618,Melanoma,entrenamiento
-ISIC_0000500,Nevus,entrenamiento
-ISIC_0013969,Melanoma,entrenamiento
-ISIC_0011131,Nevus,entrenamiento
-ISIC_0012179,Nevus,entrenamiento
-ISIC_0000049,Melanoma,entrenamiento
-ISIC_0013223,Queratosis seborreica,entrenamiento
-ISIC_0010069,Nevus,entrenamiento
-ISIC_0012464,Nevus,entrenamiento
-ISIC_0009905,Melanoma,entrenamiento
-ISIC_0000347,Nevus,entrenamiento
-ISIC_0014072,Melanoma,entrenamiento
-ISIC_0012508,Nevus,entrenamiento
-ISIC_0011398,Nevus,entrenamiento
-ISIC_0000306,Melanoma,entrenamiento
-ISIC_0014908,Nevus,entrenamiento
-ISIC_0014191,Queratosis seborreica,entrenamiento
-ISIC_0009188,Nevus,entrenamiento
-ISIC_0000013,Melanoma,entrenamiento
-ISIC_0011324,Nevus,entrenamiento
-ISIC_0012981,Nevus,entrenamiento
-ISIC_0014324,Melanoma,entrenamiento
-ISIC_0007087,Nevus,entrenamiento
-ISIC_0011366,Melanoma,entrenamiento
-ISIC_0013803,Nevus,entrenamiento
-ISIC_0012889,Queratosis seborreica,entrenamiento
-ISIC_0000095,Nevus,entrenamiento
-ISIC_0001152,Melanoma,entrenamiento
-ISIC_0000407,Nevus,entrenamiento
-ISIC_0002489,Nevus,entrenamiento
-ISIC_0000513,Melanoma,entrenamiento
-ISIC_0011304,Nevus,entrenamiento
-ISIC_0011135,Melanoma,entrenamiento
-ISIC_0013801,Nevus,entrenamiento
-ISIC_0000451,Nevus,entrenamiento
-ISIC_0014596,Queratosis seborreica,entrenamiento
-ISIC_0010597,Melanoma,entrenamiento
-ISIC_0012671,Nevus,entrenamiento
-ISIC_0013238,Nevus,entrenamiento
-ISIC_0000153,Melanoma,entrenamiento
-ISIC_0014890,Nevus,entrenamiento
-ISIC_0010372,Melanoma,entrenamiento
-ISIC_0010447,Nevus,entrenamiento
-ISIC_0000501,Nevus,entrenamiento
-ISIC_0000078,Melanoma,entrenamiento
-ISIC_0015182,Queratosis seborreica,entrenamiento
-ISIC_0009966,Nevus,entrenamiento
-ISIC_0012094,Nevus,entrenamiento
-ISIC_0010863,Melanoma,entrenamiento
-ISIC_0013417,Nevus,entrenamiento
-ISIC_0010358,Melanoma,entrenamiento
-ISIC_0013204,Nevus,entrenamiento
-ISIC_0013000,Nevus,entrenamiento
-ISIC_0000022,Melanoma,entrenamiento
-ISIC_0010574,Nevus,entrenamiento
-ISIC_0014083,Queratosis seborreica,entrenamiento
-ISIC_0009873,Nevus,entrenamiento
-ISIC_0012382,Melanoma,entrenamiento
-ISIC_0000079,Nevus,entrenamiento
-ISIC_0010233,Nevus,entrenamiento
-ISIC_0000466,Melanoma,entrenamiento
-ISIC_0013970,Nevus,entrenamiento
-ISIC_0014480,Melanoma,entrenamiento
-ISIC_0010090,Nevus,entrenamiento
-ISIC_0013177,Queratosis seborreica,entrenamiento
-ISIC_0012907,Nevus,entrenamiento
-ISIC_0012930,Melanoma,entrenamiento
-ISIC_0013118,Nevus,entrenamiento
-ISIC_0014253,Nevus,entrenamiento
-ISIC_0013832,Melanoma,entrenamiento
-ISIC_0014836,Nevus,entrenamiento
-ISIC_0011305,Melanoma,entrenamiento
-ISIC_0010093,Nevus,entrenamiento
-ISIC_0012986,Queratosis seborreica,entrenamiento
-ISIC_0013695,Nevus,entrenamiento
-ISIC_0000157,Melanoma,entrenamiento
-ISIC_0012709,Nevus,entrenamiento
-ISIC_0013592,Nevus,entrenamiento
-ISIC_0014557,Melanoma,entrenamiento
-ISIC_0000449,Nevus,entrenamiento
-ISIC_0010862,Melanoma,entrenamiento
-ISIC_0012814,Nevus,entrenamiento
-ISIC_0000504,Nevus,entrenamiento
-ISIC_0012172,Queratosis seborreica,entrenamiento
-ISIC_0000469,Melanoma,entrenamiento
-ISIC_0014664,Nevus,entrenamiento
-ISIC_0013403,Nevus,entrenamiento
-ISIC_0000520,Melanoma,entrenamiento
-ISIC_0008294,Nevus,entrenamiento
-ISIC_0010089,Melanoma,entrenamiento
-ISIC_0002353,Nevus,entrenamiento
-ISIC_0013526,Nevus,entrenamiento
-ISIC_0010591,Melanoma,entrenamiento
-ISIC_0012880,Queratosis seborreica,entrenamiento
-ISIC_0010086,Nevus,entrenamiento
-ISIC_0012787,Nevus,entrenamiento
-ISIC_0000276,Melanoma,entrenamiento
-ISIC_0005000,Nevus,entrenamiento
-ISIC_0010182,Nevus,entrenamiento
-ISIC_0010016,Melanoma,entrenamiento
-ISIC_0008280,Nevus,entrenamiento
-ISIC_0000054,Melanoma,entrenamiento
-ISIC_0012211,Nevus,entrenamiento
-ISIC_0014632,Queratosis seborreica,entrenamiento
-ISIC_0013172,Nevus,entrenamiento
-ISIC_0013184,Melanoma,entrenamiento
-ISIC_0010006,Nevus,entrenamiento
-ISIC_0012494,Nevus,entrenamiento
-ISIC_0010360,Melanoma,entrenamiento
-ISIC_0000064,Nevus,entrenamiento
-ISIC_0013775,Melanoma,entrenamiento
-ISIC_0013601,Nevus,entrenamiento
-ISIC_0015153,Queratosis seborreica,entrenamiento
-ISIC_0008403,Nevus,entrenamiento
-ISIC_0014049,Melanoma,entrenamiento
-ISIC_0012655,Nevus,entrenamiento
-ISIC_0012659,Nevus,entrenamiento
-ISIC_0013198,Melanoma,entrenamiento
-ISIC_0013390,Nevus,entrenamiento
-ISIC_0000393,Melanoma,entrenamiento
-ISIC_0009758,Nevus,entrenamiento
-ISIC_0012696,Queratosis seborreica,entrenamiento
-ISIC_0013026,Nevus,entrenamiento
-ISIC_0013674,Melanoma,entrenamiento
-ISIC_0011229,Nevus,entrenamiento
-ISIC_0012713,Nevus,entrenamiento
-ISIC_0015082,Melanoma,entrenamiento
-ISIC_0011082,Nevus,entrenamiento
-ISIC_0001134,Melanoma,entrenamiento
-ISIC_0011219,Nevus,entrenamiento
-ISIC_0011207,Nevus,entrenamiento
-ISIC_0013316,Queratosis seborreica,entrenamiento
-ISIC_0014289,Melanoma,entrenamiento
-ISIC_0000358,Nevus,entrenamiento
-ISIC_0010063,Nevus,entrenamiento
-ISIC_0000434,Melanoma,entrenamiento
-ISIC_0000530,Nevus,entrenamiento
-ISIC_0000002,Melanoma,entrenamiento
-ISIC_0011345,Nevus,entrenamiento
-ISIC_0014715,Nevus,entrenamiento
-ISIC_0000029,Melanoma,entrenamiento
-ISIC_0013682,Queratosis seborreica,entrenamiento
-ISIC_0000091,Nevus,entrenamiento
-ISIC_0000361,Nevus,entrenamiento
-ISIC_0009918,Melanoma,entrenamiento
-ISIC_0012549,Nevus,entrenamiento
-ISIC_0013719,Nevus,entrenamiento
-ISIC_0000166,Melanoma,entrenamiento
-ISIC_0000259,Nevus,entrenamiento
-ISIC_0012887,Melanoma,entrenamiento
-ISIC_0000351,Nevus,entrenamiento
-ISIC_0014638,Queratosis seborreica,entrenamiento
-ISIC_0000110,Nevus,entrenamiento
-ISIC_0000420,Melanoma,entrenamiento
-ISIC_0014394,Nevus,entrenamiento
-ISIC_0012339,Nevus,entrenamiento
-ISIC_0000142,Melanoma,entrenamiento
-ISIC_0009344,Nevus,entrenamiento
-ISIC_0013783,Melanoma,entrenamiento
-ISIC_0011225,Nevus,entrenamiento
-ISIC_0013409,Queratosis seborreica,entrenamiento
-ISIC_0011303,Nevus,entrenamiento
-ISIC_0001131,Melanoma,entrenamiento
-ISIC_0013356,Nevus,entrenamiento
-ISIC_0009975,Nevus,entrenamiento
-ISIC_0014722,Melanoma,entrenamiento
-ISIC_0000383,Nevus,entrenamiento
-ISIC_0010441,Melanoma,entrenamiento
-ISIC_0000545,Nevus,entrenamiento
-ISIC_0012902,Queratosis seborreica,entrenamiento
-ISIC_0010178,Nevus,entrenamiento
-ISIC_0014525,Melanoma,entrenamiento
-ISIC_0014469,Nevus,entrenamiento
-ISIC_0000255,Nevus,entrenamiento
-ISIC_0013652,Melanoma,entrenamiento
-ISIC_0010060,Nevus,entrenamiento
-ISIC_0000531,Melanoma,entrenamiento
-ISIC_0010074,Nevus,entrenamiento
-ISIC_0000218,Nevus,entrenamiento
-ISIC_0013364,Queratosis seborreica,entrenamiento
-ISIC_0012450,Melanoma,entrenamiento
-ISIC_0014516,Nevus,entrenamiento
-ISIC_0010066,Nevus,entrenamiento
-ISIC_0000301,Melanoma,entrenamiento
-ISIC_0010562,Nevus,entrenamiento
-ISIC_0000086,Nevus,entrenamiento
-ISIC_0012208,Melanoma,entrenamiento
-ISIC_0002879,Nevus,entrenamiento
-ISIC_0014372,Melanoma,entrenamiento
-ISIC_0013841,Queratosis seborreica,entrenamiento
-ISIC_0009914,Nevus,entrenamiento
-ISIC_0010246,Nevus,entrenamiento
-ISIC_0000294,Melanoma,entrenamiento
-ISIC_0014150,Nevus,entrenamiento
-ISIC_0012250,Nevus,entrenamiento
-ISIC_0000163,Melanoma,entrenamiento
-ISIC_0000112,Nevus,entrenamiento
-ISIC_0014151,Melanoma,entrenamiento
-ISIC_0009912,Nevus,entrenamiento
-ISIC_0014723,Queratosis seborreica,entrenamiento
-ISIC_0014904,Nevus,entrenamiento
-ISIC_0000519,Melanoma,entrenamiento
-ISIC_0010581,Nevus,entrenamiento
-ISIC_0012672,Nevus,entrenamiento
-ISIC_0012290,Melanoma,entrenamiento
-ISIC_0012309,Nevus,entrenamiento
-ISIC_0000482,Melanoma,entrenamiento
-ISIC_0009973,Nevus,entrenamiento
-ISIC_0012661,Queratosis seborreica,entrenamiento
-ISIC_0013996,Nevus,entrenamiento
-ISIC_0014395,Melanoma,entrenamiento
-ISIC_0010192,Nevus,entrenamiento
-ISIC_0013378,Nevus,entrenamiento
-ISIC_0014920,Melanoma,entrenamiento
-ISIC_0003346,Nevus,entrenamiento
-ISIC_0014238,Melanoma,entrenamiento
-ISIC_0013084,Nevus,entrenamiento
-ISIC_0000217,Nevus,entrenamiento
-ISIC_0014599,Queratosis seborreica,entrenamiento
-ISIC_0014157,Melanoma,entrenamiento
-ISIC_0014498,Nevus,entrenamiento
-ISIC_0010595,Nevus,entrenamiento
-ISIC_0000152,Melanoma,entrenamiento
-ISIC_0011317,Nevus,entrenamiento
-ISIC_0013437,Nevus,entrenamiento
-ISIC_0013777,Melanoma,entrenamiento
-ISIC_0010558,Nevus,entrenamiento
-ISIC_0012390,Queratosis seborreica,entrenamiento
-ISIC_0012756,Melanoma,entrenamiento
-ISIC_0000539,Nevus,entrenamiento
-ISIC_0014742,Nevus,entrenamiento
-ISIC_0010251,Melanoma,entrenamiento
-ISIC_0000254,Nevus,entrenamiento
-ISIC_0008600,Nevus,entrenamiento
-ISIC_0013972,Melanoma,entrenamiento
-ISIC_0000072,Nevus,entrenamiento
-ISIC_0014897,Melanoma,entrenamiento
-ISIC_0015170,Queratosis seborreica,entrenamiento
-ISIC_0012664,Nevus,entrenamiento
-ISIC_0000177,Nevus,entrenamiento
-ISIC_0000043,Melanoma,entrenamiento
-ISIC_0000524,Nevus,entrenamiento
-ISIC_0010261,Nevus,entrenamiento
-ISIC_0015110,Melanoma,entrenamiento
-ISIC_0012665,Nevus,entrenamiento
-ISIC_0013497,Melanoma,entrenamiento
-ISIC_0000181,Nevus,entrenamiento
-ISIC_0013089,Queratosis seborreica,entrenamiento
-ISIC_0000365,Nevus,entrenamiento
-ISIC_0009971,Melanoma,entrenamiento
-ISIC_0011220,Nevus,entrenamiento
-ISIC_0002093,Nevus,entrenamiento
-ISIC_0000548,Melanoma,entrenamiento
-ISIC_0000506,Nevus,entrenamiento
-ISIC_0000517,Melanoma,entrenamiento
-ISIC_0008507,Nevus,entrenamiento
-ISIC_0014570,Queratosis seborreica,entrenamiento
-ISIC_0011177,Nevus,entrenamiento
-ISIC_0011158,Melanoma,entrenamiento
-ISIC_0012108,Nevus,entrenamiento
-ISIC_0011115,Nevus,entrenamiento
-ISIC_0010231,Melanoma,entrenamiento
-ISIC_0000344,Nevus,entrenamiento
-ISIC_0000046,Melanoma,entrenamiento
-ISIC_0014771,Nevus,entrenamiento
-ISIC_0012320,Nevus,entrenamiento
-ISIC_0012282,Queratosis seborreica,entrenamiento
-ISIC_0011344,Melanoma,entrenamiento
-ISIC_0010599,Nevus,entrenamiento
-ISIC_0010473,Nevus,entrenamiento
-ISIC_0014922,Melanoma,entrenamiento
-ISIC_0009035,Nevus,entrenamiento
-ISIC_0002206,Nevus,entrenamiento
-ISIC_0000293,Melanoma,entrenamiento
-ISIC_0013274,Nevus,entrenamiento
-ISIC_0012386,Queratosis seborreica,entrenamiento
-ISIC_0014156,Melanoma,entrenamiento
-ISIC_0013024,Nevus,entrenamiento
-ISIC_0012406,Nevus,entrenamiento
-ISIC_0015079,Melanoma,entrenamiento
-ISIC_0013799,Nevus,entrenamiento
-ISIC_0014724,Nevus,entrenamiento
-ISIC_0012701,Melanoma,entrenamiento
-ISIC_0014803,Nevus,entrenamiento
-ISIC_0000143,Melanoma,entrenamiento
-ISIC_0013981,Queratosis seborreica,entrenamiento
-ISIC_0000039,Nevus,entrenamiento
-ISIC_0010846,Nevus,entrenamiento
-ISIC_0001100,Melanoma,entrenamiento
-ISIC_0000528,Nevus,entrenamiento
-ISIC_0000252,Nevus,entrenamiento
-ISIC_0012137,Melanoma,entrenamiento
-ISIC_0010215,Nevus,entrenamiento
-ISIC_0012988,Melanoma,entrenamiento
-ISIC_0000514,Nevus,entrenamiento
-ISIC_0013400,Queratosis seborreica,entrenamiento
-ISIC_0000421,Nevus,entrenamiento
-ISIC_0010080,Melanoma,entrenamiento
-ISIC_0000330,Nevus,entrenamiento
-ISIC_0011085,Nevus,entrenamiento
-ISIC_0011387,Melanoma,entrenamiento
-ISIC_0011145,Nevus,entrenamiento
-ISIC_0000413,Melanoma,entrenamiento
-ISIC_0010234,Nevus,entrenamiento
-ISIC_0013706,Queratosis seborreica,entrenamiento
-ISIC_0000476,Nevus,entrenamiento
-ISIC_0000285,Melanoma,entrenamiento
-ISIC_0002374,Nevus,entrenamiento
-ISIC_0013795,Nevus,entrenamiento
-ISIC_0013572,Melanoma,entrenamiento
-ISIC_0014707,Nevus,entrenamiento
-ISIC_0010472,Nevus,entrenamiento
-ISIC_0000283,Melanoma,entrenamiento
-ISIC_0000508,Nevus,entrenamiento
-ISIC_0013052,Queratosis seborreica,entrenamiento
-ISIC_0000164,Melanoma,entrenamiento
-ISIC_0010351,Nevus,entrenamiento
-ISIC_0013342,Nevus,entrenamiento
-ISIC_0011166,Melanoma,entrenamiento
-ISIC_0014754,Nevus,entrenamiento
-ISIC_0000003,Nevus,entrenamiento
-ISIC_0010054,Melanoma,entrenamiento
-ISIC_0011296,Nevus,entrenamiento
-ISIC_0013782,Queratosis seborreica,entrenamiento
-ISIC_0011137,Melanoma,entrenamiento
-ISIC_0014708,Nevus,entrenamiento
-ISIC_0012324,Nevus,entrenamiento
-ISIC_0011112,Melanoma,entrenamiento
-ISIC_0010047,Nevus,entrenamiento
-ISIC_0008879,Nevus,entrenamiento
-ISIC_0010194,Melanoma,entrenamiento
-ISIC_0010044,Nevus,entrenamiento
-ISIC_0000040,Melanoma,entrenamiento
-ISIC_0013432,Nevus,entrenamiento
-ISIC_0014636,Queratosis seborreica,entrenamiento
-ISIC_0000380,Nevus,entrenamiento
-ISIC_0000390,Melanoma,entrenamiento
-ISIC_0000032,Nevus,entrenamiento
-ISIC_0000225,Nevus,entrenamiento
-ISIC_0014144,Melanoma,entrenamiento
-ISIC_0013689,Nevus,entrenamiento
-ISIC_0012678,Melanoma,entrenamiento
-ISIC_0014131,Nevus,entrenamiento
-ISIC_0013929,Queratosis seborreica,entrenamiento
-ISIC_0009939,Nevus,entrenamiento
-ISIC_0010174,Melanoma,entrenamiento
-ISIC_0007038,Nevus,entrenamiento
-ISIC_0012503,Nevus,entrenamiento
-ISIC_0000516,Melanoma,entrenamiento
-ISIC_0000016,Nevus,entrenamiento
-ISIC_0000525,Nevus,entrenamiento
-ISIC_0013579,Melanoma,entrenamiento
-ISIC_0012452,Queratosis seborreica,entrenamiento
-ISIC_0012378,Nevus,entrenamiento
-ISIC_0000554,Melanoma,entrenamiento
-ISIC_0000384,Nevus,entrenamiento
-ISIC_0014174,Nevus,entrenamiento
-ISIC_0000150,Melanoma,entrenamiento
-ISIC_0010032,Nevus,entrenamiento
-ISIC_0010854,Nevus,entrenamiento
-ISIC_0014044,Melanoma,entrenamiento
-ISIC_0010598,Nevus,entrenamiento
-ISIC_0014432,Queratosis seborreica,entrenamiento
-ISIC_0013365,Melanoma,entrenamiento
-ISIC_0000470,Nevus,entrenamiento
-ISIC_0000431,Nevus,entrenamiento
-ISIC_0011315,Melanoma,entrenamiento
-ISIC_0014812,Nevus,entrenamiento
-ISIC_0009877,Nevus,entrenamiento
-ISIC_0000292,Melanoma,entrenamiento
-ISIC_0012911,Nevus,entrenamiento
-ISIC_0014609,Queratosis seborreica,entrenamiento
-ISIC_0011161,Melanoma,entrenamiento
-ISIC_0012118,Nevus,entrenamiento
-ISIC_0013603,Nevus,entrenamiento
-ISIC_0010024,Melanoma,entrenamiento
-ISIC_0002976,Nevus,entrenamiento
-ISIC_0010569,Nevus,entrenamiento
-ISIC_0014795,Melanoma,entrenamiento
-ISIC_0008347,Nevus,entrenamiento
-ISIC_0000154,Melanoma,entrenamiento
-ISIC_0010262,Nevus,entrenamiento
-ISIC_0014615,Queratosis seborreica,entrenamiento
-ISIC_0010492,Nevus,entrenamiento
-ISIC_0000298,Melanoma,entrenamiento
-ISIC_0013196,Nevus,entrenamiento
-ISIC_0005620,Nevus,entrenamiento
-ISIC_0001102,Melanoma,entrenamiento
-ISIC_0014731,Nevus,entrenamiento
-ISIC_0002439,Nevus,entrenamiento
-ISIC_0014061,Melanoma,entrenamiento
-ISIC_0014397,Queratosis seborreica,entrenamiento
-ISIC_0000387,Nevus,entrenamiento
-ISIC_0000290,Melanoma,entrenamiento
-ISIC_0009920,Nevus,entrenamiento
-ISIC_0009899,Nevus,entrenamiento
-ISIC_0012990,Melanoma,entrenamiento
-ISIC_0013320,Nevus,entrenamiento
-ISIC_0000107,Nevus,entrenamiento
-ISIC_0000282,Melanoma,entrenamiento
-ISIC_0013360,Queratosis seborreica,entrenamiento
-ISIC_0000045,Nevus,entrenamiento
-ISIC_0000174,Melanoma,entrenamiento
-ISIC_0000371,Nevus,entrenamiento
-ISIC_0000216,Nevus,entrenamiento
-ISIC_0011169,Melanoma,entrenamiento
-ISIC_0009974,Nevus,entrenamiento
-ISIC_0010382,Nevus,entrenamiento
-ISIC_0014088,Melanoma,entrenamiento
-ISIC_0013965,Nevus,entrenamiento
-ISIC_0013667,Queratosis seborreica,entrenamiento
-ISIC_0009897,Melanoma,entrenamiento
-ISIC_0000014,Nevus,entrenamiento
-ISIC_0011328,Nevus,entrenamiento
-ISIC_0013530,Melanoma,entrenamiento
-ISIC_0012966,Nevus,entrenamiento
-ISIC_0002780,Nevus,entrenamiento
-ISIC_0014891,Melanoma,entrenamiento
-ISIC_0010013,Nevus,entrenamiento
-ISIC_0014535,Queratosis seborreica,entrenamiento
-ISIC_0001133,Melanoma,entrenamiento
-ISIC_0000346,Nevus,entrenamiento
-ISIC_0014475,Nevus,entrenamiento
-ISIC_0010852,Melanoma,entrenamiento
-ISIC_0013896,Nevus,entrenamiento
-ISIC_0000236,Nevus,entrenamiento
-ISIC_0000278,Melanoma,entrenamiento
-ISIC_0010568,Nevus,entrenamiento
-ISIC_0000159,Melanoma,entrenamiento
-ISIC_0009979,Nevus,entrenamiento
-ISIC_0014029,Queratosis seborreica,entrenamiento
-ISIC_0013552,Nevus,entrenamiento
-ISIC_0014062,Melanoma,entrenamiento
-ISIC_0000128,Nevus,entrenamiento
-ISIC_0012230,Nevus,entrenamiento
-ISIC_0001105,Melanoma,entrenamiento
-ISIC_0010455,Nevus,entrenamiento
-ISIC_0012657,Nevus,entrenamiento
-ISIC_0012435,Melanoma,entrenamiento
-ISIC_0012173,Queratosis seborreica,entrenamiento
-ISIC_0010185,Nevus,entrenamiento
-ISIC_0014486,Melanoma,entrenamiento
-ISIC_0010202,Nevus,entrenamiento
-ISIC_0013086,Nevus,entrenamiento
-ISIC_0000145,Melanoma,entrenamiento
-ISIC_0009906,Nevus,entrenamiento
-ISIC_0012164,Nevus,entrenamiento
-ISIC_0013861,Melanoma,entrenamiento
-ISIC_0012416,Queratosis seborreica,entrenamiento
-ISIC_0013193,Nevus,entrenamiento
-ISIC_0015166,Melanoma,entrenamiento
-ISIC_0010254,Nevus,entrenamiento
-ISIC_0013025,Nevus,entrenamiento
-ISIC_0000310,Melanoma,entrenamiento
-ISIC_0013489,Nevus,entrenamiento
-ISIC_0008659,Nevus,entrenamiento
-ISIC_0001118,Melanoma,entrenamiento
-ISIC_0002251,Nevus,entrenamiento
-ISIC_0012811,Queratosis seborreica,entrenamiento
-ISIC_0000036,Melanoma,entrenamiento
-ISIC_0011155,Nevus,entrenamiento
-ISIC_0000069,Nevus,entrenamiento
-ISIC_0011140,Melanoma,entrenamiento
-ISIC_0010337,Nevus,entrenamiento
-ISIC_0000377,Nevus,entrenamiento
-ISIC_0013334,Melanoma,entrenamiento
-ISIC_0011088,Nevus,entrenamiento
-ISIC_0012840,Queratosis seborreica,entrenamiento
-ISIC_0000171,Melanoma,entrenamiento
-ISIC_0013433,Nevus,entrenamiento
-ISIC_0000094,Nevus,entrenamiento
-ISIC_0015109,Melanoma,entrenamiento
-ISIC_0009883,Nevus,entrenamiento
-ISIC_0014780,Nevus,prueba
-ISIC_0015944,Nevus,prueba
-ISIC_0014727,Melanoma,prueba
-ISIC_0014652,Queratosis seborreica,prueba
-ISIC_0013176,Nevus,prueba
-ISIC_0014090,Nevus,prueba
-ISIC_0015245,Nevus,prueba
-ISIC_0014103,Melanoma,prueba
-ISIC_0014815,Nevus,prueba
-ISIC_0014962,Nevus,prueba
-ISIC_0012548,Queratosis seborreica,prueba
-ISIC_0014807,Nevus,prueba
-ISIC_0014221,Melanoma,prueba
-ISIC_0016071,Nevus,prueba
-ISIC_0014693,Nevus,prueba
-ISIC_0014940,Nevus,prueba
-ISIC_0014278,Queratosis seborreica,prueba
-ISIC_0013226,Nevus,prueba
-ISIC_0013987,Melanoma,prueba
-ISIC_0012903,Nevus,prueba
-ISIC_0016055,Nevus,prueba
-ISIC_0015440,Nevus,prueba
-ISIC_0013374,Melanoma,prueba
-ISIC_0014006,Queratosis seborreica,prueba
-ISIC_0014787,Nevus,prueba
-ISIC_0012484,Nevus,prueba
-ISIC_0015937,Nevus,prueba
-ISIC_0015023,Nevus,prueba
-ISIC_0014663,Melanoma,prueba
-ISIC_0015201,Nevus,prueba
-ISIC_0012447,Queratosis seborreica,prueba
-ISIC_0015949,Nevus,prueba
-ISIC_0015060,Nevus,prueba
-ISIC_0013242,Melanoma,prueba
-ISIC_0015255,Nevus,prueba
-ISIC_0012216,Nevus,prueba
-ISIC_0012207,Queratosis seborreica,prueba
-ISIC_0015960,Nevus,prueba
-ISIC_0015142,Melanoma,prueba
-ISIC_0015312,Nevus,prueba
-ISIC_0016015,Nevus,prueba
-ISIC_0013269,Nevus,prueba
-ISIC_0014474,Queratosis seborreica,prueba
-ISIC_0015030,Nevus,prueba
-ISIC_0014982,Melanoma,prueba
-ISIC_0015003,Nevus,prueba
-ISIC_0013897,Nevus,prueba
-ISIC_0015993,Nevus,prueba
-ISIC_0013948,Melanoma,prueba
-ISIC_0014867,Nevus,prueba
-ISIC_0014619,Queratosis seborreica,prueba
-ISIC_0015625,Nevus,prueba
-ISIC_0016024,Nevus,prueba
-ISIC_0015395,Nevus,prueba
-ISIC_0014369,Melanoma,prueba
-ISIC_0015945,Nevus,prueba
-ISIC_0012323,Queratosis seborreica,prueba
-ISIC_0014949,Nevus,prueba
-ISIC_0015603,Nevus,prueba
-ISIC_0014129,Melanoma,prueba
-ISIC_0015978,Nevus,prueba
-ISIC_0015331,Nevus,prueba
-ISIC_0014942,Nevus,prueba
-ISIC_0012086,Queratosis seborreica,prueba
-ISIC_0014478,Melanoma,prueba
-ISIC_0014957,Nevus,prueba
-ISIC_0016061,Nevus,prueba
-ISIC_0015368,Nevus,prueba
-ISIC_0014910,Nevus,prueba
-ISIC_0013733,Melanoma,prueba
-ISIC_0013319,Queratosis seborreica,prueba
-ISIC_0014961,Nevus,prueba
-ISIC_0015015,Nevus,prueba
-ISIC_0013998,Nevus,prueba
-ISIC_0014336,Melanoma,prueba
-ISIC_0015161,Nevus,prueba
-ISIC_0013465,Queratosis seborreica,prueba
-ISIC_0015291,Nevus,prueba
-ISIC_0012092,Nevus,prueba
-ISIC_0014969,Nevus,prueba
-ISIC_0013767,Melanoma,prueba
-ISIC_0015363,Nevus,prueba
-ISIC_0015149,Nevus,prueba
-ISIC_0012136,Queratosis seborreica,prueba
-ISIC_0015212,Nevus,prueba
-ISIC_0014862,Melanoma,prueba
-ISIC_0016060,Nevus,prueba
-ISIC_0015241,Nevus,prueba
-ISIC_0014947,Nevus,prueba
-ISIC_0012705,Queratosis seborreica,prueba
-ISIC_0013617,Melanoma,prueba
-ISIC_0015544,Nevus,prueba
-ISIC_0015946,Nevus,prueba
-ISIC_0015984,Nevus,prueba
-ISIC_0014746,Nevus,prueba
-ISIC_0015041,Melanoma,prueba
-ISIC_0013673,Queratosis seborreica,prueba
-ISIC_0016002,Nevus,prueba
-ISIC_0013911,Nevus,prueba
-ISIC_0015998,Nevus,prueba
-ISIC_0014423,Melanoma,prueba
-ISIC_0015203,Nevus,prueba
-ISIC_0015631,Nevus,prueba
-ISIC_0014647,Queratosis seborreica,prueba
-ISIC_0015129,Nevus,prueba
-ISIC_0014814,Nevus,prueba
-ISIC_0013072,Melanoma,prueba
-ISIC_0016031,Nevus,prueba
-ISIC_0015276,Nevus,prueba
-ISIC_0012974,Queratosis seborreica,prueba
-ISIC_0016001,Nevus,prueba
-ISIC_0014872,Melanoma,prueba
-ISIC_0015417,Nevus,prueba
-ISIC_0015412,Nevus,prueba
-ISIC_0016041,Nevus,prueba
-ISIC_0015185,Melanoma,prueba
-ISIC_0012904,Nevus,prueba
-ISIC_0012537,Queratosis seborreica,prueba
-ISIC_0014907,Nevus,prueba
-ISIC_0016028,Nevus,prueba
-ISIC_0015383,Nevus,prueba
-ISIC_0013277,Melanoma,prueba
-ISIC_0014868,Nevus,prueba
-ISIC_0014626,Queratosis seborreica,prueba
-ISIC_0014798,Nevus,prueba
-ISIC_0014863,Nevus,prueba
-ISIC_0013988,Melanoma,prueba
-ISIC_0015176,Nevus,prueba
-ISIC_0015160,Nevus,prueba
-ISIC_0012314,Queratosis seborreica,prueba
-ISIC_0016006,Nevus,prueba
-ISIC_0015988,Nevus,prueba
-ISIC_0014027,Melanoma,prueba
-ISIC_0016044,Nevus,prueba
-ISIC_0012941,Nevus,prueba
-ISIC_0015411,Nevus,prueba
-ISIC_0012448,Queratosis seborreica,prueba
-ISIC_0013925,Melanoma,prueba
-ISIC_0015973,Nevus,prueba
-ISIC_0014743,Nevus,prueba
-ISIC_0015293,Nevus,prueba
-ISIC_0013472,Melanoma,prueba
-ISIC_0012551,Nevus,prueba
-ISIC_0013169,Queratosis seborreica,prueba
-ISIC_0013159,Nevus,prueba
-ISIC_0016037,Nevus,prueba
-ISIC_0015021,Nevus,prueba
-ISIC_0015163,Melanoma,prueba
-ISIC_0016038,Nevus,prueba
-ISIC_0012722,Nevus,prueba
-ISIC_0014627,Queratosis seborreica,prueba
-ISIC_0015485,Nevus,prueba
-ISIC_0014186,Melanoma,prueba
-ISIC_0016013,Nevus,prueba
-ISIC_0014876,Nevus,prueba
-ISIC_0014844,Nevus,prueba
-ISIC_0014634,Queratosis seborreica,prueba
-ISIC_0015139,Nevus,prueba
-ISIC_0014542,Melanoma,prueba
-ISIC_0013512,Nevus,prueba
-ISIC_0013045,Nevus,prueba
-ISIC_0014968,Nevus,prueba
-ISIC_0014059,Melanoma,prueba
-ISIC_0012358,Queratosis seborreica,prueba
-ISIC_0014697,Nevus,prueba
-ISIC_0015013,Nevus,prueba
-ISIC_0016009,Nevus,prueba
-ISIC_0013455,Melanoma,prueba
-ISIC_0015125,Nevus,prueba
-ISIC_0015223,Nevus,prueba
-ISIC_0014645,Queratosis seborreica,prueba
-ISIC_0015404,Nevus,prueba
-ISIC_0015955,Nevus,prueba
-ISIC_0013814,Melanoma,prueba
-ISIC_0015476,Nevus,prueba
-ISIC_0015975,Nevus,prueba
-ISIC_0012265,Queratosis seborreica,prueba
-ISIC_0015353,Nevus,prueba
-ISIC_0014790,Melanoma,prueba
-ISIC_0014720,Nevus,prueba
-ISIC_0012656,Nevus,prueba
-ISIC_0015179,Nevus,prueba
-ISIC_0014587,Queratosis seborreica,prueba
-ISIC_0014998,Nevus,prueba
-ISIC_0015004,Melanoma,prueba
-ISIC_0014833,Nevus,prueba
-ISIC_0015563,Nevus,prueba
-ISIC_0015962,Nevus,prueba
-ISIC_0012258,Melanoma,prueba
-ISIC_0014966,Nevus,prueba
-ISIC_0013393,Queratosis seborreica,prueba
-ISIC_0016056,Nevus,prueba
-ISIC_0014117,Nevus,prueba
-ISIC_0014233,Melanoma,prueba
-ISIC_0015951,Nevus,prueba
-ISIC_0015455,Nevus,prueba
-ISIC_0014644,Queratosis seborreica,prueba
-ISIC_0014854,Nevus,prueba
-ISIC_0015991,Nevus,prueba
-ISIC_0013833,Melanoma,prueba
-ISIC_0016008,Nevus,prueba
-ISIC_0016007,Nevus,prueba
-ISIC_0015638,Nevus,prueba
-ISIC_0014457,Queratosis seborreica,prueba
-ISIC_0013678,Melanoma,prueba
-ISIC_0015980,Nevus,prueba
-ISIC_0013794,Nevus,prueba
-ISIC_0012147,Nevus,prueba
-ISIC_0015982,Nevus,prueba
-ISIC_0013321,Melanoma,prueba
-ISIC_0013270,Queratosis seborreica,prueba
-ISIC_0013325,Nevus,prueba
-ISIC_0015961,Nevus,prueba
-ISIC_0015226,Nevus,prueba
-ISIC_0014434,Melanoma,prueba
-ISIC_0016012,Nevus,prueba
-ISIC_0014649,Queratosis seborreica,prueba
-ISIC_0014765,Nevus,prueba
-ISIC_0013070,Nevus,prueba
-ISIC_0012758,Melanoma,prueba
-ISIC_0016051,Nevus,prueba
-ISIC_0015559,Nevus,prueba
-ISIC_0014977,Nevus,prueba
-ISIC_0013085,Queratosis seborreica,prueba
-ISIC_0016017,Nevus,prueba
-ISIC_0014883,Melanoma,prueba
-ISIC_0015311,Nevus,prueba
-ISIC_0015436,Nevus,prueba
-ISIC_0013164,Nevus,prueba
-ISIC_0013035,Queratosis seborreica,prueba
-ISIC_0014784,Melanoma,prueba
-ISIC_0015943,Nevus,prueba
-ISIC_0016040,Nevus,prueba
-ISIC_0015330,Nevus,prueba
-ISIC_0016050,Nevus,prueba
-ISIC_0013842,Melanoma,prueba
-ISIC_0012273,Queratosis seborreica,prueba
-ISIC_0012836,Nevus,prueba
-ISIC_0016022,Nevus,prueba
-ISIC_0014698,Nevus,prueba
-ISIC_0013457,Melanoma,prueba
-ISIC_0014955,Nevus,prueba
-ISIC_0015202,Nevus,prueba
-ISIC_0013170,Queratosis seborreica,prueba
-ISIC_0014773,Nevus,prueba
-ISIC_0014506,Melanoma,prueba
-ISIC_0016011,Nevus,prueba
-ISIC_0015216,Nevus,prueba
-ISIC_0015184,Nevus,prueba
-ISIC_0014629,Queratosis seborreica,prueba
-ISIC_0015959,Nevus,prueba
-ISIC_0013588,Melanoma,prueba
-ISIC_0015057,Nevus,prueba
-ISIC_0014753,Nevus,prueba
-ISIC_0015118,Nevus,prueba
-ISIC_0012425,Melanoma,prueba
-ISIC_0012654,Nevus,prueba
-ISIC_0012928,Queratosis seborreica,prueba
-ISIC_0012357,Nevus,prueba
-ISIC_0015130,Nevus,prueba
-ISIC_0016026,Nevus,prueba
-ISIC_0014541,Melanoma,prueba
-ISIC_0015102,Nevus,prueba
-ISIC_0012955,Queratosis seborreica,prueba
-ISIC_0013109,Nevus,prueba
-ISIC_0012837,Nevus,prueba
-ISIC_0013766,Melanoma,prueba
-ISIC_0014768,Nevus,prueba
-ISIC_0015568,Nevus,prueba
-ISIC_0012240,Queratosis seborreica,prueba
-ISIC_0015218,Nevus,prueba
-ISIC_0014489,Melanoma,prueba
-ISIC_0014786,Nevus,prueba
-ISIC_0015964,Nevus,prueba
-ISIC_0014943,Nevus,prueba
-ISIC_0013230,Nevus,prueba
-ISIC_0012178,Queratosis seborreica,prueba
-ISIC_0014454,Melanoma,prueba
-ISIC_0014796,Nevus,prueba
-ISIC_0016043,Nevus,prueba
-ISIC_0014687,Nevus,prueba
-ISIC_0013867,Melanoma,prueba
-ISIC_0014879,Nevus,prueba
-ISIC_0013977,Queratosis seborreica,prueba
-ISIC_0016014,Nevus,prueba
-ISIC_0015244,Nevus,prueba
-ISIC_0014948,Nevus,prueba
-ISIC_0015251,Melanoma,prueba
-ISIC_0012149,Nevus,prueba
-ISIC_0013708,Queratosis seborreica,prueba
-ISIC_0015537,Nevus,prueba
-ISIC_0015215,Nevus,prueba
-ISIC_0015180,Melanoma,prueba
-ISIC_0014728,Nevus,prueba
-ISIC_0013600,Nevus,prueba
-ISIC_0015614,Nevus,prueba
-ISIC_0012199,Queratosis seborreica,prueba
-ISIC_0015133,Melanoma,prueba
-ISIC_0016025,Nevus,prueba
-ISIC_0015645,Nevus,prueba
+image_id,diagnostico,conjunto,ancho,alto,lado_mayor,imagen_grande,particion
+ISIC_0007528,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0012513,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0014857,Melanoma,validacion,6628,4439,6628,True,ajuste
+ISIC_0006914,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013527,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0013637,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0012191,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0015256,Melanoma,validacion,6668,4459,6668,True,ajuste
+ISIC_0006651,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013127,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0012127,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0014428,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014633,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0014162,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0015445,Nevus,validacion,6641,4440,6641,True,ajuste
+ISIC_0012380,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0013128,Nevus,validacion,3872,2592,3872,True,ajuste
+ISIC_0015124,Melanoma,validacion,6682,4421,6682,True,ajuste
+ISIC_0007344,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014635,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0013188,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0014558,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014829,Nevus,validacion,6642,4441,6642,True,ajuste
+ISIC_0012143,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0012160,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012159,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0015062,Queratosis seborreica,validacion,6602,4380,6602,True,ajuste
+ISIC_0014985,Melanoma,validacion,6662,4440,6662,True,ajuste
+ISIC_0012221,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0014620,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0012684,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0013644,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0008524,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0012720,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0013082,Nevus,validacion,3872,2592,3872,True,ajuste
+ISIC_0006815,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0013702,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014038,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0015144,Nevus,validacion,6641,4420,6641,True,ajuste
+ISIC_0003539,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014597,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0014937,Nevus,validacion,6688,4439,6688,True,ajuste
+ISIC_0013491,Melanoma,validacion,3008,2000,3008,True,ajuste
+ISIC_0015496,Nevus,validacion,6688,4459,6688,True,ajuste
+ISIC_0014624,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0012313,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012151,Melanoma,validacion,3008,2000,3008,True,ajuste
+ISIC_0014618,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0007241,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0006671,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014055,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0015313,Nevus,validacion,6688,4419,6688,True,ajuste
+ISIC_0012288,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0015372,Nevus,validacion,6668,4419,6668,True,ajuste
+ISIC_0014608,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0001769,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0012099,Melanoma,validacion,3008,2000,3008,True,ajuste
+ISIC_0013104,Nevus,validacion,3872,2592,3872,True,ajuste
+ISIC_0012204,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0012956,Nevus,validacion,3872,2592,3872,True,ajuste
+ISIC_0012109,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0013663,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014637,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0012126,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012210,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0015443,Nevus,validacion,6601,4401,6601,True,ajuste
+ISIC_0014302,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0012335,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0013632,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0007235,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0012256,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0013736,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014610,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0013132,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012400,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0013215,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0014931,Melanoma,validacion,6688,4439,6688,True,ajuste
+ISIC_0014211,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0012965,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0014139,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0013561,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012434,Melanoma,validacion,3008,2000,3008,True,ajuste
+ISIC_0012547,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0013863,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0003582,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013549,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014712,Queratosis seborreica,validacion,6621,4422,6621,True,ajuste
+ISIC_0014178,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0012206,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012254,Queratosis seborreica,validacion,3008,2000,3008,True,ajuste
+ISIC_0003805,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013651,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0012316,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0013421,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0014989,Nevus,validacion,6640,4420,6640,True,ajuste
+ISIC_0014217,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0015043,Nevus,validacion,6621,4401,6621,True,ajuste
+ISIC_0014601,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0004337,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0007141,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0012492,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0014809,Melanoma,validacion,6622,4421,6622,True,ajuste
+ISIC_0015211,Nevus,validacion,6622,4401,6622,True,ajuste
+ISIC_0014611,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0003462,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013828,Melanoma,validacion,3008,2000,3008,True,ajuste
+ISIC_0007332,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0012383,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0014945,Nevus,validacion,6688,4439,6688,True,ajuste
+ISIC_0003657,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014616,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0013518,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0001871,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013010,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012959,Queratosis seborreica,validacion,3872,2592,3872,True,ajuste
+ISIC_0012660,Nevus,validacion,2304,1536,2304,True,ajuste
+ISIC_0014946,Melanoma,validacion,6688,4439,6688,True,ajuste
+ISIC_0015483,Nevus,validacion,6668,4459,6668,True,ajuste
+ISIC_0012927,Queratosis seborreica,validacion,3872,2592,3872,True,ajuste
+ISIC_0013562,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0015243,Melanoma,validacion,6688,4459,6688,True,ajuste
+ISIC_0013945,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0012306,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0012876,Nevus,validacion,3872,2592,3872,True,ajuste
+ISIC_0012417,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0013898,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0014979,Melanoma,validacion,6642,4420,6642,True,ajuste
+ISIC_0008025,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014572,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0012746,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0013501,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0012201,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0014382,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0015401,Nevus,validacion,6648,4419,6648,True,ajuste
+ISIC_0012222,Nevus,validacion,3008,2000,3008,True,ajuste
+ISIC_0014212,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0014688,Melanoma,validacion,6648,4398,6648,True,ajuste
+ISIC_0001852,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014623,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0012538,Nevus,validacion,4288,2848,4288,True,ajuste
+ISIC_0013232,Melanoma,validacion,3008,2000,3008,True,ajuste
+ISIC_0013793,Nevus,validacion,2304,1536,2304,True,ajuste
+ISIC_0014568,Queratosis seborreica,validacion,2592,1936,2592,True,ajuste
+ISIC_0015627,Nevus,validacion,6608,4379,6608,True,ajuste
+ISIC_0007796,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0014037,Melanoma,validacion,4288,2848,4288,True,ajuste
+ISIC_0014310,Queratosis seborreica,validacion,4288,2848,4288,True,ajuste
+ISIC_0007156,Nevus,validacion,3024,2016,3024,True,ajuste
+ISIC_0013689,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014136,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013890,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012274,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012453,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012680,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013499,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013667,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0002673,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014930,Nevus,entrenamiento,6728,4459,6728,True,entrenamiento
+ISIC_0003174,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014501,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013150,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014825,Nevus,entrenamiento,6642,4441,6642,True,entrenamiento
+ISIC_0008998,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013229,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013783,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012214,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013554,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014046,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013430,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014156,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012693,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012374,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002374,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0009252,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0015079,Melanoma,entrenamiento,6621,4401,6621,True,entrenamiento
+ISIC_0013929,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000387,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012481,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012756,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014685,Nevus,entrenamiento,6648,4419,6648,True,entrenamiento
+ISIC_0014029,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013118,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014839,Nevus,entrenamiento,6622,4441,6622,True,entrenamiento
+ISIC_0013674,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000421,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012810,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014682,Nevus,entrenamiento,6628,4399,6628,True,entrenamiento
+ISIC_0013996,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000415,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014430,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012517,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000423,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012322,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000520,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0008236,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014028,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013383,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0006612,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000150,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012676,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014264,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000110,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0006114,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012512,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012148,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014032,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012460,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013359,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013801,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000431,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0015113,Queratosis seborreica,entrenamiento,6682,4441,6682,True,entrenamiento
+ISIC_0013480,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013844,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014692,Nevus,entrenamiento,6648,4419,6648,True,entrenamiento
+ISIC_0002885,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014651,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000128,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0001128,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014522,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014763,Nevus,entrenamiento,6642,4421,6642,True,entrenamiento
+ISIC_0014535,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012094,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013184,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013032,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000088,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012840,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013172,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013198,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000100,Nevus,entrenamiento,2272,1704,2272,True,entrenamiento
+ISIC_0014066,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013065,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013610,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008879,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013000,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014490,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012245,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012990,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002489,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013235,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012735,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014621,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014385,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012806,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013403,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012495,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013268,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013594,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000101,Nevus,entrenamiento,2272,1704,2272,True,entrenamiento
+ISIC_0003308,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012278,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012379,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014788,Melanoma,entrenamiento,6622,4441,6622,True,entrenamiento
+ISIC_0013090,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013192,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014431,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014625,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0012678,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000451,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012381,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014013,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013765,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013346,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013340,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012653,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0000434,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012183,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013688,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0005187,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012789,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013427,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013585,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014664,Nevus,entrenamiento,6628,4419,6628,True,entrenamiento
+ISIC_0013695,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0009504,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0001148,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013134,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000116,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014904,Nevus,entrenamiento,6668,4439,6668,True,entrenamiento
+ISIC_0012671,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014325,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012390,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012508,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0004715,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0008785,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012887,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014811,Queratosis seborreica,entrenamiento,6641,4441,6641,True,entrenamiento
+ISIC_0013395,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013982,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013865,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014164,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012172,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014453,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014769,Nevus,entrenamiento,6642,4422,6642,True,entrenamiento
+ISIC_0014144,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013664,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012329,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013053,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012179,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0015082,Melanoma,entrenamiento,6708,4439,6708,True,entrenamiento
+ISIC_0000091,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013034,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000381,Nevus,entrenamiento,2101,1943,2101,True,entrenamiento
+ISIC_0012116,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0015284,Melanoma,entrenamiento,6708,4459,6708,True,entrenamiento
+ISIC_0000107,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013174,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014860,Nevus,entrenamiento,6668,4439,6668,True,entrenamiento
+ISIC_0013190,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013525,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013163,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012833,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0005000,Nevus,entrenamiento,4256,2848,4256,True,entrenamiento
+ISIC_0000102,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0000519,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014923,Nevus,entrenamiento,6748,4499,6748,True,entrenamiento
+ISIC_0012986,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0008993,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014361,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000397,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013275,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012415,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014263,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013141,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014696,Nevus,entrenamiento,6648,4459,6648,True,entrenamiento
+ISIC_0013737,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014571,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013800,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014163,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013181,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014748,Nevus,entrenamiento,6668,4419,6668,True,entrenamiento
+ISIC_0014598,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013227,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012348,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000133,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014328,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012282,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013390,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000141,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014045,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000137,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012237,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0009860,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0001102,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014458,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012905,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013621,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000521,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013055,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013805,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014433,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012527,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014951,Melanoma,entrenamiento,6687,4439,6687,True,entrenamiento
+ISIC_0012233,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012699,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000380,Nevus,entrenamiento,2155,1958,2155,True,entrenamiento
+ISIC_0014615,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000142,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012865,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013302,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0004115,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0015108,Queratosis seborreica,entrenamiento,6642,4420,6642,True,entrenamiento
+ISIC_0015190,Melanoma,entrenamiento,6648,4419,6648,True,entrenamiento
+ISIC_0000392,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0002251,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0000093,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013680,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013861,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014926,Nevus,entrenamiento,6708,4439,6708,True,entrenamiento
+ISIC_0014869,Nevus,entrenamiento,6648,4459,6648,True,entrenamiento
+ISIC_0013500,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013691,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014821,Nevus,entrenamiento,6642,4422,6642,True,entrenamiento
+ISIC_0013816,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013886,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013579,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013625,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012788,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000443,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014684,Nevus,entrenamiento,6628,4419,6628,True,entrenamiento
+ISIC_0013573,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014723,Queratosis seborreica,entrenamiento,6602,4382,6602,True,entrenamiento
+ISIC_0005620,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013935,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014114,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000145,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013742,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013434,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012961,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012285,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013740,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013584,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012739,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012164,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012826,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013995,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012294,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008541,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014830,Nevus,entrenamiento,6681,4441,6681,True,entrenamiento
+ISIC_0000149,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013425,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012455,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014665,Nevus,entrenamiento,6688,4419,6688,True,entrenamiento
+ISIC_0013797,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0015005,Melanoma,entrenamiento,6647,4439,6647,True,entrenamiento
+ISIC_0013971,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013052,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014925,Nevus,entrenamiento,6708,4439,6708,True,entrenamiento
+ISIC_0007087,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013572,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014808,Nevus,entrenamiento,6642,4422,6642,True,entrenamiento
+ISIC_0015220,Queratosis seborreica,entrenamiento,6682,4441,6682,True,entrenamiento
+ISIC_0002107,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014702,Nevus,entrenamiento,6641,4400,6641,True,entrenamiento
+ISIC_0000147,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0008347,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014632,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0004985,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012999,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014308,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014846,Nevus,entrenamiento,6641,4440,6641,True,entrenamiento
+ISIC_0013580,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000383,Nevus,entrenamiento,2117,1988,2117,True,entrenamiento
+ISIC_0013523,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013530,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013193,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014393,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014913,Nevus,entrenamiento,6708,4439,6708,True,entrenamiento
+ISIC_0014222,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012673,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014760,Nevus,entrenamiento,6648,4439,6648,True,entrenamiento
+ISIC_0014823,Queratosis seborreica,entrenamiento,6622,4441,6622,True,entrenamiento
+ISIC_0012700,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014127,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014836,Nevus,entrenamiento,6622,4401,6622,True,entrenamiento
+ISIC_0014149,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012469,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013799,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000139,Melanoma,entrenamiento,2816,2112,2816,True,entrenamiento
+ISIC_0014794,Nevus,entrenamiento,6621,4441,6621,True,entrenamiento
+ISIC_0012675,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014599,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014834,Nevus,entrenamiento,6661,4421,6661,True,entrenamiento
+ISIC_0014480,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014469,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014001,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012661,Queratosis seborreica,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0013808,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014072,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012182,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014726,Nevus,entrenamiento,6641,4440,6641,True,entrenamiento
+ISIC_0012473,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012494,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013626,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012672,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012669,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014609,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014557,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000135,Nevus,entrenamiento,2272,1704,2272,True,entrenamiento
+ISIC_0000419,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0006021,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012478,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013334,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012384,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012827,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0007693,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012238,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014099,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013517,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012442,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002439,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013364,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014183,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012406,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014838,Nevus,entrenamiento,6640,4420,6640,True,entrenamiento
+ISIC_0000085,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013178,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014133,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012982,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0008294,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012777,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013443,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014360,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0002488,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014742,Nevus,entrenamiento,6648,4419,6648,True,entrenamiento
+ISIC_0000463,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013370,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014365,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013553,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013304,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014975,Melanoma,entrenamiento,6688,4459,6688,True,entrenamiento
+ISIC_0012377,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013424,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012787,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014158,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014395,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012828,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012235,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013456,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014713,Nevus,entrenamiento,6602,4401,6602,True,entrenamiento
+ISIC_0014157,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014581,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014908,Nevus,entrenamiento,6688,4439,6688,True,entrenamiento
+ISIC_0014851,Nevus,entrenamiento,6648,4439,6648,True,entrenamiento
+ISIC_0013498,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014486,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012452,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013147,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013516,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000146,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014511,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014537,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012681,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014131,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013429,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0002093,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014576,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0012657,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0013369,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014187,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013922,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014650,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000455,Nevus,entrenamiento,2283,1824,2283,True,entrenamiento
+ISIC_0012683,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014108,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013204,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013725,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014516,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013378,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014795,Melanoma,entrenamiento,6641,4420,6641,True,entrenamiento
+ISIC_0000130,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014612,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014394,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013114,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0001133,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012823,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013687,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012105,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013845,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013080,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012844,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012889,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012351,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012701,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012325,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008256,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014083,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0005787,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0000420,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012253,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014248,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013166,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012677,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012391,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012135,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013896,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012880,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014771,Nevus,entrenamiento,6621,4420,6621,True,entrenamiento
+ISIC_0000393,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0000118,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0000396,Nevus,entrenamiento,2565,2000,2565,True,entrenamiento
+ISIC_0014606,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014441,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013578,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013747,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012706,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013165,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012930,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012177,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000092,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012725,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013167,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000152,Melanoma,entrenamiento,2592,1944,2592,True,entrenamiento
+ISIC_0012744,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012549,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014785,Nevus,entrenamiento,6621,4401,6621,True,entrenamiento
+ISIC_0014636,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014722,Melanoma,entrenamiento,6602,4402,6602,True,entrenamiento
+ISIC_0005555,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013012,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013835,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014617,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014518,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012489,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000136,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012814,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014273,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014357,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0004309,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012939,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012888,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012932,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013490,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013311,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014667,Nevus,entrenamiento,6688,4459,6688,True,entrenamiento
+ISIC_0013969,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0015038,Queratosis seborreica,entrenamiento,6602,4381,6602,True,entrenamiento
+ISIC_0013552,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012320,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000108,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013832,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014216,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013487,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0012855,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012334,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013972,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013841,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0007557,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013888,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014353,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013639,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014595,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0005548,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013819,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013807,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013618,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014579,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0007038,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014094,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014890,Nevus,entrenamiento,6715,4457,6715,True,entrenamiento
+ISIC_0013671,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014593,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0002469,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014253,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000151,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0002453,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012217,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014791,Nevus,entrenamiento,6641,4441,6641,True,entrenamiento
+ISIC_0000449,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0001142,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012518,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013371,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013486,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0012309,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0001134,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012211,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014804,Queratosis seborreica,entrenamiento,6661,4461,6661,True,entrenamiento
+ISIC_0013433,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012506,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014372,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014699,Nevus,entrenamiento,6581,4402,6581,True,entrenamiento
+ISIC_0015295,Queratosis seborreica,entrenamiento,6688,4439,6688,True,entrenamiento
+ISIC_0000087,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0009583,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013777,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012338,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014640,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000126,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013983,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014527,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0008145,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012224,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013461,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014525,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012670,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0009160,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013706,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012259,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000155,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012741,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0004346,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013409,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013249,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014543,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0008403,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013039,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013236,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012526,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000413,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013558,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013084,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014607,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014739,Nevus,entrenamiento,6688,4439,6688,True,entrenamiento
+ISIC_0015189,Melanoma,entrenamiento,6668,4439,6668,True,entrenamiento
+ISIC_0000900,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0000882,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014594,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013652,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014775,Nevus,entrenamiento,6642,4401,6642,True,entrenamiento
+ISIC_0013568,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013310,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014526,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013258,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012205,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013187,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013026,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014272,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014290,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013489,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0000425,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014680,Nevus,entrenamiento,6688,4439,6688,True,entrenamiento
+ISIC_0014577,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013497,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013075,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012108,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012378,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013223,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014897,Melanoma,entrenamiento,6668,4459,6668,True,entrenamiento
+ISIC_0013713,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012770,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012209,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013980,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013986,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012907,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014845,Nevus,entrenamiento,6622,4401,6622,True,entrenamiento
+ISIC_0014076,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013817,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012873,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014346,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012156,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013984,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014639,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000379,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0000131,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012665,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012715,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013958,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013031,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014657,Nevus,entrenamiento,6602,4361,6602,True,entrenamiento
+ISIC_0014708,Nevus,entrenamiento,6622,4421,6622,True,entrenamiento
+ISIC_0012208,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014191,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013096,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013656,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000099,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014987,Melanoma,entrenamiento,6621,4420,6621,True,entrenamiento
+ISIC_0014432,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013595,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008029,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014185,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014229,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014654,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0012711,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008626,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014062,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013526,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012155,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002616,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0002246,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012382,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013155,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014819,Queratosis seborreica,entrenamiento,6621,4420,6621,True,entrenamiento
+ISIC_0013315,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013862,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014171,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013106,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013731,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012911,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013027,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000395,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012891,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014074,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014473,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014911,Nevus,entrenamiento,6708,4439,6708,True,entrenamiento
+ISIC_0001126,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013136,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013200,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014299,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012664,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014507,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014724,Nevus,entrenamiento,6582,4382,6582,True,entrenamiento
+ISIC_0014605,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000426,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014291,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012257,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014004,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014573,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013037,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000390,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014782,Nevus,entrenamiento,6661,4441,6661,True,entrenamiento
+ISIC_0000125,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013458,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013329,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014079,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013314,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013962,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013177,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013494,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014920,Melanoma,entrenamiento,6668,4439,6668,True,entrenamiento
+ISIC_0013410,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013024,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013056,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014274,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013975,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013946,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000456,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014603,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0002459,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014545,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014093,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000098,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012397,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012137,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012710,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014150,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014933,Nevus,entrenamiento,6688,4399,6688,True,entrenamiento
+ISIC_0012103,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014324,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013837,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002438,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0000095,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014397,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014476,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000124,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0009297,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014866,Nevus,entrenamiento,6688,4459,6688,True,entrenamiento
+ISIC_0013335,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000156,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0004110,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0000384,Nevus,entrenamiento,2583,2096,2583,True,entrenamiento
+ISIC_0014694,Nevus,entrenamiento,6648,4439,6648,True,entrenamiento
+ISIC_0012475,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012298,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0006193,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012487,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000444,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012170,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0007475,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0002879,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012246,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0001119,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013333,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000105,Nevus,entrenamiento,2592,1944,2592,True,entrenamiento
+ISIC_0002871,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000113,Nevus,entrenamiento,2816,2112,2816,True,entrenamiento
+ISIC_0014983,Melanoma,entrenamiento,6621,4420,6621,True,entrenamiento
+ISIC_0015260,Queratosis seborreica,entrenamiento,6708,4439,6708,True,entrenamiento
+ISIC_0013492,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013942,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012263,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014347,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013040,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012496,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012793,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012878,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014289,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014569,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0000080,Nevus,entrenamiento,2592,1944,2592,True,entrenamiento
+ISIC_0013121,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013690,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013874,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012696,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000473,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0009758,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013831,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012281,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013682,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013217,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012690,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013997,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012167,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014580,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013438,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013965,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012450,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000409,Nevus,entrenamiento,2601,1909,2601,True,entrenamiento
+ISIC_0014515,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000089,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012529,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014249,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012871,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012856,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012511,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0008116,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0015219,Melanoma,entrenamiento,6640,4441,6640,True,entrenamiento
+ISIC_0014716,Nevus,entrenamiento,6641,4440,6641,True,entrenamiento
+ISIC_0012719,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012150,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013330,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000148,Melanoma,entrenamiento,2816,2112,2816,True,entrenamiento
+ISIC_0013798,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014628,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0012318,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0001118,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0008992,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000416,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0015044,Queratosis seborreica,entrenamiento,6621,4422,6621,True,entrenamiento
+ISIC_0013086,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014238,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012740,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002806,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013684,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0003005,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014190,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000407,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013597,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012845,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002836,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014189,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012950,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012945,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012898,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013559,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014832,Melanoma,entrenamiento,6642,4440,6642,True,entrenamiento
+ISIC_0013970,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0002476,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013493,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0002975,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014061,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013197,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012520,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013685,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014173,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000391,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013676,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014803,Nevus,entrenamiento,6642,4420,6642,True,entrenamiento
+ISIC_0014554,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0015045,Melanoma,entrenamiento,6602,4382,6602,True,entrenamiento
+ISIC_0012360,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014898,Nevus,entrenamiento,6648,4439,6648,True,entrenamiento
+ISIC_0009533,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014770,Queratosis seborreica,entrenamiento,6682,4382,6682,True,entrenamiento
+ISIC_0014049,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013748,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012303,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012692,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0015181,Queratosis seborreica,entrenamiento,6607,4419,6607,True,entrenamiento
+ISIC_0014735,Melanoma,entrenamiento,6648,4399,6648,True,entrenamiento
+ISIC_0013207,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0002780,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0009083,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012800,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0015166,Melanoma,entrenamiento,6627,4459,6627,True,entrenamiento
+ISIC_0000378,Nevus,entrenamiento,2530,2122,2530,True,entrenamiento
+ISIC_0008528,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0009035,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012962,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014088,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012879,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013603,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013936,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013360,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000385,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012107,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012544,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013581,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014638,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013843,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0009298,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000448,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014327,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014585,Queratosis seborreica,entrenamiento,5184,3456,5184,True,entrenamiento
+ISIC_0012674,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008207,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012311,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0001105,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013146,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012539,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014745,Nevus,entrenamiento,6688,4439,6688,True,entrenamiento
+ISIC_0014707,Nevus,entrenamiento,6641,4400,6641,True,entrenamiento
+ISIC_0014422,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012854,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014166,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013205,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013672,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013643,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0015032,Queratosis seborreica,entrenamiento,6622,4402,6622,True,entrenamiento
+ISIC_0013398,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012250,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0015204,Melanoma,entrenamiento,6641,4420,6641,True,entrenamiento
+ISIC_0012521,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013129,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013248,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0009564,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000143,Melanoma,entrenamiento,2592,1944,2592,True,entrenamiento
+ISIC_0012976,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013910,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012141,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013201,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013762,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013047,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013927,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014174,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012742,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012290,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014843,Nevus,entrenamiento,6642,4421,6642,True,entrenamiento
+ISIC_0014831,Queratosis seborreica,entrenamiento,6642,4420,6642,True,entrenamiento
+ISIC_0013596,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000377,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0001100,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0000123,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012090,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000138,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0015109,Melanoma,entrenamiento,6661,4441,6661,True,entrenamiento
+ISIC_0002647,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013601,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014582,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0006940,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014132,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012284,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0009078,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012790,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000403,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0000445,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0004168,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013196,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012342,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000120,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014151,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0003056,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000129,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012666,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014818,Nevus,entrenamiento,6641,4401,6641,True,entrenamiento
+ISIC_0012988,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014783,Nevus,entrenamiento,6661,4422,6661,True,entrenamiento
+ISIC_0014529,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014641,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0012203,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014082,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0009599,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014081,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013397,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013079,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0008280,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012118,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012187,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012299,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000154,Melanoma,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0000109,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0000082,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0013087,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014630,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014316,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000436,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013233,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013094,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014410,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0001131,Melanoma,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0008406,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013385,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012212,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013092,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014891,Melanoma,entrenamiento,6668,4439,6668,True,entrenamiento
+ISIC_0003728,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012883,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014797,Nevus,entrenamiento,6622,4421,6622,True,entrenamiento
+ISIC_0012543,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012435,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013015,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014805,Nevus,entrenamiento,6661,4461,6661,True,entrenamiento
+ISIC_0015110,Melanoma,entrenamiento,6681,4401,6681,True,entrenamiento
+ISIC_0013864,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0008552,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000112,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014026,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014337,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014120,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013306,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0002948,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0008507,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013839,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014504,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012376,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014715,Nevus,entrenamiento,6622,4400,6622,True,entrenamiento
+ISIC_0013592,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000140,Melanoma,entrenamiento,2816,2112,2816,True,entrenamiento
+ISIC_0012851,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013120,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0000132,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0012413,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013567,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014169,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014089,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012655,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0013124,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0015200,Melanoma,entrenamiento,6661,4422,6661,True,entrenamiento
+ISIC_0012386,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012658,Nevus,entrenamiento,2304,1536,2304,True,entrenamiento
+ISIC_0012804,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0001103,Melanoma,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013243,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0015182,Queratosis seborreica,entrenamiento,6628,4419,6628,True,entrenamiento
+ISIC_0012445,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0008396,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013634,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013112,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012516,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013796,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0005639,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0000153,Melanoma,entrenamiento,2592,1944,2592,True,entrenamiento
+ISIC_0013244,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014622,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013001,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0005666,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0014366,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000433,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0013474,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012713,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013173,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014919,Melanoma,entrenamiento,6708,4459,6708,True,entrenamiento
+ISIC_0012679,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014583,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0012970,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012749,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012940,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0014812,Nevus,entrenamiento,6642,4422,6642,True,entrenamiento
+ISIC_0012952,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013437,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000412,Melanoma,entrenamiento,2597,2185,2597,True,entrenamiento
+ISIC_0012324,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012981,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012459,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000094,Nevus,entrenamiento,2048,1536,2048,True,entrenamiento
+ISIC_0014331,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014848,Nevus,entrenamiento,6628,4419,6628,True,entrenamiento
+ISIC_0013804,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014341,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012271,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014922,Melanoma,entrenamiento,6668,4439,6668,True,entrenamiento
+ISIC_0012685,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0000418,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0012173,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013961,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014092,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013023,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013213,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012359,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014073,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013775,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0006711,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013048,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0012704,Queratosis seborreica,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013606,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013675,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014850,Nevus,entrenamiento,6668,4459,6668,True,entrenamiento
+ISIC_0014502,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014596,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0014044,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014754,Nevus,entrenamiento,6648,4399,6648,True,entrenamiento
+ISIC_0013140,Nevus,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0006326,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0013933,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000410,Melanoma,entrenamiento,2313,1985,2313,True,entrenamiento
+ISIC_0013879,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012268,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013836,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0014031,Queratosis seborreica,entrenamiento,3872,2592,3872,True,entrenamiento
+ISIC_0013365,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0006982,Nevus,entrenamiento,3024,2016,3024,True,entrenamiento
+ISIC_0012523,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0012662,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0014602,Queratosis seborreica,entrenamiento,2592,1936,2592,True,entrenamiento
+ISIC_0013840,Melanoma,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0012768,Nevus,entrenamiento,3008,2000,3008,True,entrenamiento
+ISIC_0013830,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0000439,Nevus,entrenamiento,3072,2304,3072,True,entrenamiento
+ISIC_0014179,Queratosis seborreica,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013815,Melanoma,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0013326,Nevus,entrenamiento,4288,2848,4288,True,entrenamiento
+ISIC_0015988,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013911,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014506,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0012273,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0014957,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0014948,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0016053,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013696,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014910,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0014876,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0012199,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015411,Nevus,test,6668,4419,6668,True,prueba
+ISIC_0013948,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0016007,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0015972,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0015951,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014652,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0014780,Nevus,test,6682,4441,6682,True,prueba
+ISIC_0014513,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014947,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0015003,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0012903,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013321,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014648,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0013794,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015941,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0012904,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0015436,Nevus,test,6681,4440,6681,True,prueba
+ISIC_0015229,Melanoma,test,6661,4420,6661,True,prueba
+ISIC_0012836,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0012265,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015944,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015645,Nevus,test,6682,4442,6682,True,prueba
+ISIC_0014663,Melanoma,test,6668,4479,6668,True,prueba
+ISIC_0015218,Nevus,test,6642,4422,6642,True,prueba
+ISIC_0015241,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0012448,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0014720,Nevus,test,6622,4420,6622,True,prueba
+ISIC_0014255,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014867,Nevus,test,6668,4459,6668,True,prueba
+ISIC_0014854,Nevus,test,6708,4439,6708,True,prueba
+ISIC_0013325,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0012314,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015949,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014219,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014753,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0015417,Nevus,test,6748,4439,6748,True,prueba
+ISIC_0012484,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014110,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014863,Nevus,test,6648,4419,6648,True,prueba
+ISIC_0012240,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015226,Nevus,test,6661,4441,6661,True,prueba
+ISIC_0016008,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0012092,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014800,Melanoma,test,6642,4422,6642,True,prueba
+ISIC_0015021,Nevus,test,6628,4419,6628,True,prueba
+ISIC_0014631,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0013230,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014940,Nevus,test,6708,4439,6708,True,prueba
+ISIC_0014963,Melanoma,test,6688,4459,6688,True,prueba
+ISIC_0016019,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015983,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0014998,Nevus,test,6628,4399,6628,True,prueba
+ISIC_0012207,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0012989,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0015353,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0015960,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015057,Nevus,test,6681,4420,6681,True,prueba
+ISIC_0015293,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0013988,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0014590,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0015216,Nevus,test,6621,4420,6621,True,prueba
+ISIC_0015184,Nevus,test,6607,4399,6607,True,prueba
+ISIC_0012654,Nevus,test,2304,1536,2304,True,prueba
+ISIC_0014542,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015255,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0014627,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0015603,Nevus,test,6662,4420,6662,True,prueba
+ISIC_0014798,Nevus,test,6662,4441,6662,True,prueba
+ISIC_0014746,Nevus,test,6642,4420,6642,True,prueba
+ISIC_0015180,Melanoma,test,6628,4399,6628,True,prueba
+ISIC_0015202,Nevus,test,6661,4401,6661,True,prueba
+ISIC_0015563,Nevus,test,6668,4419,6668,True,prueba
+ISIC_0013035,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015996,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014982,Melanoma,test,6641,4420,6641,True,prueba
+ISIC_0014833,Nevus,test,6641,4441,6641,True,prueba
+ISIC_0015943,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015310,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0014647,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0014434,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0016028,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0015991,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013109,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015948,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013457,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0012372,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015999,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015215,Nevus,test,6642,4441,6642,True,prueba
+ISIC_0015212,Nevus,test,6640,4420,6640,True,prueba
+ISIC_0014233,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0016003,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014743,Nevus,test,6628,4399,6628,True,prueba
+ISIC_0014626,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0015614,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0015176,Nevus,test,6628,4439,6628,True,prueba
+ISIC_0013073,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0016005,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0015311,Nevus,test,6708,4459,6708,True,prueba
+ISIC_0013270,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0012147,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013767,Melanoma,test,3872,2592,3872,True,prueba
+ISIC_0012837,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0014687,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0015023,Nevus,test,6668,4459,6668,True,prueba
+ISIC_0014454,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014693,Nevus,test,6628,4439,6628,True,prueba
+ISIC_0012928,Queratosis seborreica,test,3872,2592,3872,True,prueba
+ISIC_0015139,Nevus,test,6662,4422,6662,True,prueba
+ISIC_0016054,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014786,Nevus,test,6642,4420,6642,True,prueba
+ISIC_0014872,Melanoma,test,6668,4459,6668,True,prueba
+ISIC_0015160,Nevus,test,6601,4382,6601,True,prueba
+ISIC_0012364,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0014955,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0012656,Nevus,test,2304,1536,2304,True,prueba
+ISIC_0014727,Melanoma,test,6641,4441,6641,True,prueba
+ISIC_0015283,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0014868,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0013393,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0014942,Nevus,test,6668,4419,6668,True,prueba
+ISIC_0016009,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014784,Melanoma,test,6642,4422,6642,True,prueba
+ISIC_0015129,Nevus,test,6662,4422,6662,True,prueba
+ISIC_0015331,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0015464,Nevus,test,6641,4422,6641,True,prueba
+ISIC_0012323,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0013813,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014815,Nevus,test,6661,4420,6661,True,prueba
+ISIC_0016012,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0015125,Nevus,test,6662,4422,6662,True,prueba
+ISIC_0013842,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0016025,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014386,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0016052,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0015330,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0015964,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014790,Melanoma,test,6641,4441,6641,True,prueba
+ISIC_0016046,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014634,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0013897,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0015060,Nevus,test,6602,4380,6602,True,prueba
+ISIC_0014489,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015947,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015368,Nevus,test,6608,4399,6608,True,prueba
+ISIC_0016036,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0012178,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015130,Nevus,test,6661,4401,6661,True,prueba
+ISIC_0014077,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015013,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0016011,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0012722,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0012258,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0013708,Queratosis seborreica,test,3872,2592,3872,True,prueba
+ISIC_0016051,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0015223,Nevus,test,6682,4422,6682,True,prueba
+ISIC_0014765,Nevus,test,6681,4441,6681,True,prueba
+ISIC_0014027,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014879,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0014949,Nevus,test,6708,4459,6708,True,prueba
+ISIC_0012330,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015510,Nevus,test,6681,4440,6681,True,prueba
+ISIC_0015952,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014478,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015102,Nevus,test,6681,4441,6681,True,prueba
+ISIC_0015363,Nevus,test,6687,4439,6687,True,prueba
+ISIC_0014653,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0016024,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0012425,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015015,Nevus,test,6607,4419,6607,True,prueba
+ISIC_0016035,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014787,Nevus,test,6641,4421,6641,True,prueba
+ISIC_0013764,Queratosis seborreica,test,3872,2592,3872,True,prueba
+ISIC_0012357,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013867,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015942,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013226,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0014768,Nevus,test,6642,4421,6642,True,prueba
+ISIC_0015115,Melanoma,test,6681,4422,6681,True,prueba
+ISIC_0013600,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013170,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0014977,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0016040,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014349,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015244,Nevus,test,6708,4439,6708,True,prueba
+ISIC_0015582,Nevus,test,6688,4419,6688,True,prueba
+ISIC_0014409,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015485,Nevus,test,6648,4439,6648,True,prueba
+ISIC_0014907,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0015004,Melanoma,test,6628,4459,6628,True,prueba
+ISIC_0014943,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0013512,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015291,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0012136,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0013411,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014090,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014698,Nevus,test,6642,4401,6642,True,prueba
+ISIC_0015245,Nevus,test,6708,4439,6708,True,prueba
+ISIC_0016022,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013953,Melanoma,test,3872,2592,3872,True,prueba
+ISIC_0013465,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015638,Nevus,test,6641,4420,6641,True,prueba
+ISIC_0013164,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014796,Nevus,test,6641,4420,6641,True,prueba
+ISIC_0015206,Melanoma,test,6580,4401,6580,True,prueba
+ISIC_0015149,Nevus,test,6601,4382,6601,True,prueba
+ISIC_0014251,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015161,Nevus,test,6601,4382,6601,True,prueba
+ISIC_0014968,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0013739,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0016004,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013070,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0015030,Nevus,test,6602,4382,6602,True,prueba
+ISIC_0014600,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0015962,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0013565,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015179,Nevus,test,6628,4399,6628,True,prueba
+ISIC_0015395,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0015476,Nevus,test,6668,4439,6668,True,prueba
+ISIC_0012537,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0014423,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015969,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015979,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015312,Nevus,test,6708,4459,6708,True,prueba
+ISIC_0014697,Nevus,test,6642,4401,6642,True,prueba
+ISIC_0015167,Melanoma,test,6668,4418,6668,True,prueba
+ISIC_0014574,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0014969,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0014773,Nevus,test,6642,4420,6642,True,prueba
+ISIC_0015997,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013908,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0014728,Nevus,test,6627,4399,6627,True,prueba
+ISIC_0015537,Nevus,test,6641,4402,6641,True,prueba
+ISIC_0012447,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015958,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013636,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0016014,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014807,Nevus,test,6621,4401,6621,True,prueba
+ISIC_0014117,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0012086,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0012941,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013833,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015957,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013269,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0016000,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013277,Melanoma,test,3008,2000,3008,True,prueba
+ISIC_0014966,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0013673,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0014814,Nevus,test,6620,4420,6620,True,prueba
+ISIC_0014961,Nevus,test,6688,4459,6688,True,prueba
+ISIC_0016070,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013473,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015276,Nevus,test,6708,4439,6708,True,prueba
+ISIC_0014586,Queratosis seborreica,test,5184,3456,5184,True,prueba
+ISIC_0013045,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0015990,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014059,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0016041,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0015950,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014006,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015404,Nevus,test,6648,4419,6648,True,prueba
+ISIC_0013459,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015203,Nevus,test,6642,4422,6642,True,prueba
+ISIC_0015383,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0016068,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013998,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014619,Queratosis seborreica,test,2592,1936,2592,True,prueba
+ISIC_0013374,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015961,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0014962,Nevus,test,6688,4439,6688,True,prueba
+ISIC_0013159,Nevus,test,3872,2592,3872,True,prueba
+ISIC_0013615,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0014844,Nevus,test,6620,4420,6620,True,prueba
+ISIC_0012387,Queratosis seborreica,test,3008,2000,3008,True,prueba
+ISIC_0015940,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0012149,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0016072,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014546,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0016043,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013319,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015412,Nevus,test,6648,4419,6648,True,prueba
+ISIC_0016058,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0013733,Melanoma,test,4288,2848,4288,True,prueba
+ISIC_0015118,Nevus,test,6680,4422,6680,True,prueba
+ISIC_0012216,Nevus,test,3008,2000,3008,True,prueba
+ISIC_0012551,Nevus,test,4288,2848,4288,True,prueba
+ISIC_0014392,Queratosis seborreica,test,4288,2848,4288,True,prueba
+ISIC_0015185,Melanoma,test,6608,4419,6608,True,prueba
+ISIC_0015201,Nevus,test,6681,4402,6681,True,prueba
+ISIC_0013176,Nevus,test,3008,2000,3008,True,prueba
