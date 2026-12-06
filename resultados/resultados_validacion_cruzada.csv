@@ -1,0 +1,9 @@
+Modelo,Variante,AUC medio,Desvío entre folds,Mejores hiperparámetros
+Random Forest,1. TPI,0.7047543180914766,0.02639835875287138,"{'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 5}"
+Random Forest,2. Color normalizado,0.7005558519026455,0.027318411779556705,"{'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 10}"
+Random Forest,3. + Wavelets,0.7293244506876131,0.02439365754690341,"{'max_depth': None, 'max_features': 0.3, 'min_samples_leaf': 1}"
+Random Forest,4. + PCA,0.72336177155828,0.04165510195954739,"{'max_depth': 10, 'max_features': 'sqrt', 'min_samples_leaf': 5}"
+Gradient Boosting,1. TPI,0.698173581909827,0.04362381368750047,"{'learning_rate': 0.1, 'max_depth': 5, 'max_iter': 100}"
+Gradient Boosting,2. Color normalizado,0.703269411127357,0.053428502527136414,"{'learning_rate': 0.1, 'max_depth': 2, 'max_iter': 300}"
+Gradient Boosting,3. + Wavelets,0.7057150374465293,0.03408685410316114,"{'learning_rate': 0.03, 'max_depth': 5, 'max_iter': 100}"
+Gradient Boosting,4. + PCA,0.713756200750789,0.04590753157692593,"{'learning_rate': 0.03, 'max_depth': 5, 'max_iter': 300}"
