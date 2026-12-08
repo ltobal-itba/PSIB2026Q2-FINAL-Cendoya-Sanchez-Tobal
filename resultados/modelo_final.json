@@ -1,11 +1,11 @@
 {
   "modelo": "Random Forest",
   "variante": "3. + Wavelets",
-  "umbral": 0.28,
+  "umbral": 0.22253024517902806,
   "hiperparametros": {
     "class_weight": "balanced",
-    "max_depth": null,
-    "max_features": 0.3,
+    "max_depth": 10,
+    "max_features": "sqrt",
     "min_samples_leaf": 1,
     "n_estimators": 300
   },
